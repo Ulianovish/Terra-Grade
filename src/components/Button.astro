@@ -1,0 +1,114 @@
+---
+export interface Props {
+  variant?: 'primary' | 'secondary' | 'accent' | 'outline';
+  size?: 'sm' | 'md' | 'lg';
+  href?: string;
+  type?: 'button' | 'submit' | 'reset';
+  disabled?: boolean;
+  fullWidth?: boolean;
+  class?: string;
+  target?: '_blank' | '_self' | '_parent' | '_top';
+  rel?: string;
+}
+
+const {
+  variant = 'primary',
+  size = 'md',
+  href,
+  type = 'button',
+  disabled = false,
+  fullWidth = false,
+  class: className = '',
+  target,
+  rel,
+  ...rest
+} = Astro.props;
+
+// Base classes
+const baseClasses = 'inline-flex items-center justify-center font-medium rounded-custom transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed';
+
+// Variant classes
+const variantClasses = {
+  primary: 'bg-primary-500 text-white hover:bg-primary-600 focus:ring-primary-500 shadow-custom hover:shadow-lg',
+  secondary: 'bg-white text-primary-500 border-2 border-primary-500 hover:bg-primary-50 focus:ring-primary-500',
+  accent: 'bg-accent-400 text-white hover:bg-accent-500 focus:ring-accent-400 shadow-custom hover:shadow-lg',
+  outline: 'bg-transparent text-secondary-700 border-2 border-secondary-300 hover:bg-secondary-50 hover:border-secondary-400 focus:ring-secondary-500'
+};
+
+// Size classes
+const sizeClasses = {
+  sm: 'px-4 py-2 text-sm',
+  md: 'px-6 py-3 text-base',
+  lg: 'px-8 py-4 text-lg'
+};
+
+// Width classes
+const widthClasses = fullWidth ? 'w-full' : '';
+
+// Combine all classes
+const buttonClasses = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${widthClasses} ${className}`.trim();
+
+// Determine if it's a link or button
+const isLink = !!href;
+const Component = isLink ? 'a' : 'button';
+
+// Link-specific props
+const linkProps = isLink ? {
+  href,
+  target,
+  rel: target === '_blank' ? 'noopener noreferrer' : rel
+} : {};
+
+// Button-specific props
+const buttonProps = !isLink ? {
+  type,
+  disabled
+} : {};
+---
+
+{isLink ? (
+  <a class={buttonClasses} {...linkProps} {...rest}>
+    <slot />
+  </a>
+) : (
+  <button class={buttonClasses} {...buttonProps} {...rest}>
+    <slot />
+  </button>
+)}
+
+<style>
+  /* Additional hover effects */
+  .btn-hover-lift {
+    transition: all 0.2s ease;
+  }
+  
+  .btn-hover-lift:hover {
+    transform: translateY(-1px);
+  }
+  
+  /* Loading state (for future use) */
+  .btn-loading {
+    position: relative;
+    color: transparent;
+  }
+  
+  .btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+</style>

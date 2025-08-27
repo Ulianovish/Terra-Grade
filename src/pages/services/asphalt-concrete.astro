@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Asphalt & Concrete Installation - Terra Grade LLC"
+  description="Professional asphalt paving and concrete installation services in Hilliard, FL. Parking lots, driveways, curbing and more."
+  keywords="asphalt paving, concrete installation, parking lots, driveways, curbing, Hilliard Florida"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-accent-50 to-primary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/80"></div>
+      <div class="relative container-custom py-20">
+        <div class="text-center max-w-4xl mx-auto">
+          <nav class="flex justify-center mb-6" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+              <li class="inline-flex items-center">
+                <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <a href="/services" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Services</a>
+                </div>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-accent-500 font-medium">Asphalt & Concrete Installation</span>
+                </div>
+              </li>
+            </ol>
+          </nav>
+          
+          <h1 class="text-4xl md:text-6xl font-display font-bold text-secondary-900 mb-6 leading-tight animate-fade-in-up">
+            <span class="bg-gradient-to-r from-accent-400 to-primary-400 bg-clip-text text-transparent">Asphalt & Concrete Installation</span>
+          </h1>
+          <p class="text-xl text-secondary-600 mb-8 leading-relaxed animate-fade-in-up animation-delay-200">
+            Professional asphalt paving and concrete installation services for commercial and residential projects in Hilliard, FL.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-300">
+            <Button variant="accent" size="lg" href="/contact">
+              Request Free Quote
+            </Button>
+            <Button variant="secondary" size="lg" href="tel:+19048134719">
+              Call: (904) 813-4719
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Professional Asphalt Paving
+            </h2>
+            <p class="text-lg text-secondary-600 mb-6">
+              We offer complete asphalt paving services for parking lots, driveways, and commercial surfaces.
+            </p>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Commercial Parking Lots</h3>
+                  <p class="text-secondary-600">Parking lot paving for shopping centers, offices, and businesses.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Residential Driveways</h3>
+                  <p class="text-secondary-600">Installation of durable and attractive driveways for homes.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Repair & Maintenance</h3>
+                  <p class="text-secondary-600">Crack repair, sealing, and preventive maintenance services.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_600,h_400,q_auto:good,f_auto/terra-grade/general/site-work-pic-10.jpg" 
+              alt="Asphalt paving machine and roller compactor" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_600,h_400,q_auto:good,f_auto/terra-grade/general/site-work-pic-2.jpg" 
+              alt="Concrete curbing with grading work" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+          <div class="order-1 lg:order-2">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Concrete Installation
+            </h2>
+            <p class="text-lg text-secondary-600 mb-6">
+              Specialists in curbing, sidewalk, and concrete surface installation for commercial and residential projects.
+            </p>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Curbs & Gutters</h3>
+                  <p class="text-secondary-600">Concrete curb installation for parking lots and streets.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Sidewalks & Walkways</h3>
+                  <p class="text-secondary-600">Construction of durable and accessible sidewalks.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-accent-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Decorative Surfaces</h3>
+                  <p class="text-secondary-600">Stamped and decorative concrete for special projects.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Our Process
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We follow a proven process to ensure quality results on every project.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">1</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Assessment</h3>
+            <p class="text-secondary-600">We assess the site and provide a detailed quote.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">2</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Preparation</h3>
+            <p class="text-secondary-600">We prepare the base and level the work area.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">3</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Installation</h3>
+            <p class="text-secondary-600">We apply asphalt or concrete with professional equipment.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">4</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Finishing</h3>
+            <p class="text-secondary-600">We perform final finishing and area cleanup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-accent-400 to-primary-400">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready for Your Paving Project?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Get a free quote for your asphalt or concrete project. Our team is ready to help you.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Quote
+          </Button>
+          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-accent-500">
+            Call: (904) 813-4719
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

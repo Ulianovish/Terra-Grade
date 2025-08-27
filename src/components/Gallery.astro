@@ -1,0 +1,398 @@
+---
+// Importar datos de imágenes desde el archivo JSON
+import cloudinaryImagesData from '../../cloudinary-images.json';
+
+// Función para generar URLs de Cloudinary con transformaciones
+function generateCloudinaryUrl(publicId, options = {}) {
+  const baseUrl = 'https://res.cloudinary.com/dwsdq4quw/image/upload';
+  const transformations = [];
+  
+  if (options.width && options.height) {
+    transformations.push(`c_fill,w_${options.width},h_${options.height}`);
+  }
+  if (options.quality) {
+    transformations.push(`q_${options.quality}`);
+  }
+  if (options.format) {
+    transformations.push(`f_${options.format}`);
+  }
+  
+  const transformString = transformations.length > 0 ? `/${transformations.join(',')}` : '';
+  return `${baseUrl}${transformString}/${publicId}.jpg`;
+}
+
+// Procesar imágenes desde el archivo JSON
+const allCloudinaryImages = cloudinaryImagesData.map(image => ({
+  publicId: image.publicId,
+  url: generateCloudinaryUrl(image.publicId, {
+    width: 400,
+    height: 300,
+    quality: 'auto',
+    format: 'auto'
+  }),
+  fullUrl: generateCloudinaryUrl(image.publicId, {
+    width: 1200,
+    height: 900,
+    quality: 'auto',
+    format: 'auto'
+  }),
+  alt: image.originalName.replace(/\.(webp|jpg|jpeg|png)$/i, '').replace(/[-_]/g, ' '),
+  originalName: image.originalName,
+  folder: image.folder
+}));
+
+// Mapeo de imágenes a subcategorías basado en la clasificación de terra grade images.txt
+const imageMapping = {
+  // Site Preparation & Grading
+  'site-work-pic-1': 'site-preparation',
+  'site-work-pic-8': 'site-preparation', 
+  'site-work-pic-20': 'site-preparation',
+  'site-work-pic-22': 'site-preparation',
+  'grade-work-pic-1': 'site-preparation',
+  'grade-work-pic-2': 'site-preparation',
+  'grade-work-pic-5': 'site-preparation',
+  'grade-work-pic-6': 'site-preparation',
+  'grade-work-pic-7': 'site-preparation',
+  'grade-work-pic-8': 'site-preparation',
+  'grade-work-pic-9': 'site-preparation',
+  'grade-work-pic-10': 'site-preparation',
+  'grade-work-pic-11': 'site-preparation',
+  'grade-work-pic-12': 'site-preparation',
+  'grade-work-pic-13': 'site-preparation',
+  'grade-work-pic-14': 'site-preparation',
+  'grade-work-pic-15': 'site-preparation',
+  'grade-work-pic-17': 'site-preparation',
+  'grade-work-pic-19': 'site-preparation',
+  'grade-work-pic-22': 'site-preparation',
+  'grade-work-pic-23': 'site-preparation',
+  'grade-work-pic-24': 'site-preparation',
+  'grade-work-pic-26': 'site-preparation',
+  'grade-work-pic-27': 'site-preparation',
+  'grade-work-pic-28': 'site-preparation',
+  'grade-work-pic-29': 'site-preparation',
+  'grade-work-pic-30': 'site-preparation',
+  'grade-work-pic-34': 'site-preparation',
+  
+  // Asphalt & Concrete Installation
+  'site-work-pic-2': 'asphalt-concrete',
+  'site-work-pic-3': 'asphalt-concrete',
+  'site-work-pic-4': 'asphalt-concrete',
+  'site-work-pic-5': 'asphalt-concrete',
+  'site-work-pic-6': 'asphalt-concrete',
+  'site-work-pic-7': 'asphalt-concrete',
+  'site-work-pic-9': 'asphalt-concrete',
+  'site-work-pic-10': 'asphalt-concrete',
+  'site-work-pic-11': 'asphalt-concrete',
+  'site-work-pic-12': 'asphalt-concrete',
+  'site-work-pic-13': 'asphalt-concrete',
+  'site-work-pic-14': 'asphalt-concrete',
+  'site-work-pic-15': 'asphalt-concrete',
+  'site-work-pic-16': 'asphalt-concrete',
+  'site-work-pic-17': 'asphalt-concrete',
+  'site-work-pic-18': 'asphalt-concrete',
+  'site-work-pic-19': 'asphalt-concrete',
+  'ditch-paving-pic-2': 'asphalt-concrete',
+  'ditch-paving-pic-4': 'asphalt-concrete',
+  'ditch-paving-pic-5': 'asphalt-concrete',
+  'ditch-paving-pic-8': 'asphalt-concrete',
+  'ditch-paving-pic-11': 'asphalt-concrete',
+  'ditch-paving-pic-14': 'asphalt-concrete',
+  'ditch-paving-pic-15': 'asphalt-concrete',
+  'ditch-paving-pic-16': 'asphalt-concrete',
+  'ditch-paving-pic-17': 'asphalt-concrete',
+  'ditch-paving-pic-18': 'asphalt-concrete',
+  'ditch-paving-pic-19': 'asphalt-concrete',
+  'grade-work-pic-16': 'asphalt-concrete',
+  'grade-work-pic-18': 'asphalt-concrete',
+  'grade-work-pic-20': 'asphalt-concrete',
+  'grade-work-pic-21': 'asphalt-concrete',
+  'grade-work-pic-25': 'asphalt-concrete',
+  'grade-work-pic-31': 'asphalt-concrete',
+  'grade-work-pic-33': 'asphalt-concrete',
+  
+  // Drainage Solutions
+  'ditch-paving-pic-1': 'drainage',
+  'ditch-paving-pic-3': 'drainage',
+  'ditch-paving-pic-6': 'drainage',
+  'ditch-paving-pic-7': 'drainage',
+  'ditch-paving-pic-9': 'drainage',
+  'ditch-paving-pic-10': 'drainage',
+  'ditch-paving-pic-12': 'drainage',
+  'ditch-paving-pic-13': 'drainage',
+  'grade-work-pic-32': 'drainage',
+  'grade-work-pic-35': 'drainage',
+  
+  // Excavation & Backfilling
+  'site-work-pic-21': 'excavation',
+  'landscape-pic-11': 'excavation',
+  
+  // Land Clearing
+  'landscape-pic-1': 'land-clearing',
+  'landscape-pic-2': 'land-clearing',
+  'landscape-pic-3': 'land-clearing',
+  'landscape-pic-4': 'land-clearing',
+  'landscape-pic-5': 'land-clearing',
+  'landscape-pic-6': 'land-clearing',
+  'landscape-pic-7': 'land-clearing',
+  'landscape-pic-8': 'land-clearing',
+  'landscape-pic-9': 'land-clearing',
+  'landscape-pic-10': 'land-clearing',
+  'landscape-pic-12': 'land-clearing',
+  
+  // Custom Paver Installations
+  'pavers-and-landscape-pic-1': 'paver-installations',
+  'pavers-and-landscape-pic-2': 'paver-installations',
+  'pavers-and-landscape-pic-3': 'paver-installations',
+  'pavers-and-landscape-pic-4': 'paver-installations',
+  'pavers-pic-1': 'paver-installations',
+  'pavers-pic-5': 'paver-installations',
+  'pavers-pic-6': 'paver-installations',
+  'pavers-pic-10': 'paver-installations',
+  'pavers-pic-12': 'paver-installations',
+  'pavers-pic-13': 'paver-installations',
+  
+  // Patio Design & Build
+  'pavers-pic-7': 'patio-design',
+  'pavers-pic-8': 'patio-design',
+  'pavers-pic-9': 'patio-design',
+  
+  // Fire Pits & Seating Areas
+  'pavers-pic-2': 'fire-pits-seating',
+  'pavers-pic-4': 'fire-pits-seating',
+  'pavers-pic-11': 'fire-pits-seating',
+  
+  // Retaining Wall Construction
+  'retention-wall-pic-1': 'retaining-walls',
+  'retention-wall-pic-2': 'retaining-walls',
+  'retention-wall-pic-3': 'retaining-walls'
+};
+
+// Mapear imágenes a subcategorías
+const allImages = allCloudinaryImages.map(image => {
+  const imageName = image.publicId.split('/').pop();
+  const subcategory = imageMapping[imageName] || 'site-preparation';
+  return {
+    ...image,
+    category: subcategory
+  };
+});
+
+// Project data with English titles and descriptions
+const projectData = {
+  'site-preparation': {
+    title: 'Site Preparation & Grading',
+    description: 'Land clearing, leveling and site preparation for construction',
+    color: 'primary'
+  },
+  'asphalt-concrete': {
+    title: 'Asphalt & Concrete Installation',
+    description: 'Paving, curb installation and concrete surfaces',
+    color: 'accent'
+  },
+  'drainage': {
+    title: 'Drainage Solutions',
+    description: 'Drainage systems, channels and stormwater management',
+    color: 'secondary'
+  },
+  'excavation': {
+    title: 'Excavation & Backfilling',
+    description: 'Excavation work, earthmoving and backfill operations',
+    color: 'primary'
+  },
+  'land-clearing': {
+    title: 'Land Clearing',
+    description: 'Tree removal, vegetation clearing and site cleanup',
+    color: 'secondary'
+  },
+  'paver-installations': {
+    title: 'Custom Paver Installations',
+    description: 'Professional paver installation for driveways and walkways',
+    color: 'accent'
+  },
+  'patio-design': {
+    title: 'Patio Design & Build',
+    description: 'Custom patio design and construction services',
+    color: 'primary'
+  },
+  'fire-pits-seating': {
+    title: 'Fire Pits & Seating Areas',
+    description: 'Outdoor fire pit installation and seating wall construction',
+    color: 'secondary'
+  },
+  'retaining-walls': {
+    title: 'Retaining Wall Construction',
+    description: 'Structural retaining walls and landscape support systems',
+    color: 'accent'
+  }
+};
+
+// Categorías para filtros
+const categories = Object.keys(projectData);
+---
+
+<section class="gallery-container">
+  <!-- Filtros -->
+  <div class="filter-section mb-8">
+    <div class="flex flex-wrap justify-center gap-4">
+      <button 
+        class="filter-btn active px-6 py-3 rounded-full border-2 border-accent-400 bg-accent-400 text-white font-medium transition-all duration-200 hover:bg-accent-500" 
+        data-filter="all"
+      >
+        All Projects
+      </button>
+      {categories.map(category => (
+        <button 
+          class="filter-btn px-6 py-3 rounded-full border-2 border-secondary-300 text-secondary-600 font-medium transition-all duration-200 hover:border-primary-400 hover:text-primary-500" 
+          data-filter={category}
+        >
+          {projectData[category].title}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  <!-- Grid de Imágenes -->
+  <div class="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery-grid">
+    {allImages.map((image, index) => (
+      <div 
+        class="gallery-item group cursor-pointer" 
+        data-category={image.category}
+        data-full-url={image.fullUrl}
+        data-alt={image.alt}
+      >
+        <div class="card overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+          <div class="relative overflow-hidden">
+            <img 
+              src={image.url}
+              alt={image.alt}
+              class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+              loading={index < 6 ? 'eager' : 'lazy'}
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="inline-block px-3 py-1 bg-primary-500 rounded-full text-sm font-medium mb-2">
+                {projectData[image.category].title}
+              </span>
+              <p class="text-sm">{image.alt}</p>
+            </div>
+            <!-- Icono de zoom -->
+            <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div class="bg-white/20 backdrop-blur-sm rounded-full p-2">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- Modal para vista completa -->
+  <div id="image-modal" class="fixed inset-0 bg-black/90 z-50 hidden items-center justify-center p-4">
+    <div class="relative max-w-4xl max-h-full">
+      <button id="close-modal" class="absolute -top-12 right-0 text-white hover:text-gray-300 transition-colors">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+      <img id="modal-image" src="" alt="" class="max-w-full max-h-full object-contain" />
+      <div id="modal-caption" class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent text-white p-4">
+        <p class="text-lg font-medium"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .gallery-item[data-category]:not([data-category="all"]) {
+    transition: all 0.3s ease;
+  }
+  
+  .gallery-item.hidden {
+    display: none;
+  }
+  
+  .filter-btn.active {
+    @apply border-accent-400 bg-accent-400 text-white;
+  }
+  
+  .filter-btn:not(.active) {
+    @apply border-secondary-300 text-secondary-600;
+  }
+  
+  .filter-btn:not(.active):hover {
+    @apply border-primary-400 text-primary-500;
+  }
+</style>
+
+<script>
+  // Funcionalidad de filtros
+  document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const modal = document.getElementById('image-modal');
+    const modalImage = document.getElementById('modal-image');
+    const modalCaption = document.getElementById('modal-caption');
+    const closeModal = document.getElementById('close-modal');
+    
+    // Filtros
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.getAttribute('data-filter');
+        
+        // Actualizar botones activos
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        
+        // Filtrar elementos
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.classList.remove('hidden');
+            item.style.display = 'block';
+          } else {
+            item.classList.add('hidden');
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+    
+    // Modal de imagen
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const fullUrl = item.getAttribute('data-full-url');
+        const alt = item.getAttribute('data-alt');
+        
+        modalImage.src = fullUrl;
+        modalImage.alt = alt;
+        modalCaption.querySelector('p').textContent = alt;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    
+    // Cerrar modal
+    function closeImageModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = 'auto';
+    }
+    
+    closeModal.addEventListener('click', closeImageModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeImageModal();
+      }
+    });
+    
+    // Cerrar con ESC
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeImageModal();
+      }
+    });
+  });
+</script>

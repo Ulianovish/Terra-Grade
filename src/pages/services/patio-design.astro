@@ -1,0 +1,345 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<BaseLayout title="Custom Patio Design & Build | Terra Grade" description="Professional patio design and construction services. Custom outdoor living spaces with premium materials, expert craftsmanship, and innovative design solutions.">
+  <Header />
+  
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-amber-900 via-amber-800 to-amber-700 text-white py-24">
+    <div class="absolute inset-0 bg-black/30"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Breadcrumb -->
+      <nav class="mb-8">
+        <ol class="flex items-center space-x-2 text-amber-200">
+          <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+          <li class="text-amber-300">/</li>
+          <li><a href="/services" class="hover:text-white transition-colors">Services</a></li>
+          <li class="text-amber-300">/</li>
+          <li class="text-white font-medium">Patio Design &amp; Build</li>
+        </ol>
+      </nav>
+      
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+            Custom <span class="text-amber-300">Patio Design</span> &amp; Build
+          </h1>
+          <p class="text-xl mb-8 text-amber-100 leading-relaxed">
+            Create the perfect outdoor living space with our custom patio design and construction services. From intimate gathering spaces to expansive entertainment areas, we bring your vision to life with expert craftsmanship and premium materials.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="/contact" class="bg-amber-500 hover:bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-center">
+              Get Free Design Consultation
+            </a>
+            <a href="tel:+1234567890" class="border-2 border-white text-white hover:bg-white hover:text-amber-800 px-8 py-4 rounded-lg font-semibold transition-all duration-300 text-center">
+              Call Now
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <img 
+            src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247611/terra-grade/hardscape/pavers-and-landscape-pic-1.jpg" 
+            alt="Large residential paver patio with circular tree planter feature" 
+            class="rounded-lg shadow-2xl w-full h-auto"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-3 gap-12">
+        <!-- Main Content -->
+        <div class="lg:col-span-2">
+          <!-- Service Overview -->
+          <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Professional Patio Design &amp; Construction</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed">
+              Terra Grade specializes in creating stunning outdoor living spaces through custom patio design and construction. Our comprehensive approach combines innovative design concepts with expert craftsmanship to deliver patios that perfectly complement your lifestyle and property.
+            </p>
+            <p class="text-gray-700 mb-6 leading-relaxed">
+              From initial concept to final installation, we work closely with you to create outdoor spaces that extend your living area, increase property value, and provide years of enjoyment for family and friends.
+            </p>
+            
+            <!-- Sub-services -->
+            <div class="grid md:grid-cols-2 gap-6 mt-8">
+              <div class="border-l-4 border-amber-500 pl-4">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Custom Design</h3>
+                <p class="text-gray-600">Personalized patio designs that reflect your style and complement your home's architecture.</p>
+              </div>
+              <div class="border-l-4 border-amber-500 pl-4">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Material Selection</h3>
+                <p class="text-gray-600">Expert guidance in choosing the perfect materials for durability, beauty, and budget.</p>
+              </div>
+              <div class="border-l-4 border-amber-500 pl-4">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Landscape Integration</h3>
+                <p class="text-gray-600">Seamless integration with existing landscaping and outdoor features.</p>
+              </div>
+              <div class="border-l-4 border-amber-500 pl-4">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Multi-Level Patios</h3>
+                <p class="text-gray-600">Complex multi-level designs that maximize space and create visual interest.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image Gallery -->
+          <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6">Our Patio Design Projects</h3>
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+              <div class="space-y-4">
+                <img 
+                  src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247612/terra-grade/hardscape/pavers-and-landscape-pic-2.webp" 
+                  alt="Residential paver patio with curved landscaped borders" 
+                  class="rounded-lg shadow-md w-full h-64 object-cover"
+                />
+                <p class="text-sm text-gray-600">Residential paver patio with curved landscaped borders</p>
+              </div>
+              <div class="space-y-4">
+                <img 
+                  src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247616/terra-grade/hardscape/pavers-and-landscape-pic-4.webp" 
+                  alt="Elevated paver patio construction in progress" 
+                  class="rounded-lg shadow-md w-full h-64 object-cover"
+                />
+                <p class="text-sm text-gray-600">Elevated paver patio construction showcasing our building process</p>
+              </div>
+            </div>
+            <div class="mb-6">
+              <img 
+                src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247614/terra-grade/hardscape/pavers-and-landscape-pic-3.jpg" 
+                alt="White light colored gravel or aggregate surface installation" 
+                class="rounded-lg shadow-md w-full h-64 object-cover"
+              />
+              <p class="text-sm text-gray-600 mt-2">Specialty aggregate surface installation for modern patio designs</p>
+            </div>
+          </div>
+
+          <!-- Types of Projects -->
+          <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6">Types of Patio Projects We Design &amp; Build</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="text-xl font-semibold text-amber-700 mb-4">Residential Patios</h4>
+                <ul class="space-y-2 text-gray-700">
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Intimate dining and entertaining spaces
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Large family gathering areas
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Pool deck and spa surrounds
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Garden patios and meditation spaces
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Multi-level terraced designs
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-xl font-semibold text-amber-700 mb-4">Commercial Spaces</h4>
+                <ul class="space-y-2 text-gray-700">
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Restaurant outdoor dining areas
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Hotel and resort patio spaces
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Office building courtyards
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Retail plaza gathering areas
+                  </li>
+                  <li class="flex items-start">
+                    <span class="text-amber-500 mr-2 mt-1">•</span>
+                    Community center outdoor spaces
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Design Process -->
+          <div class="bg-white rounded-lg shadow-lg p-8">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6">Our Patio Design &amp; Build Process</h3>
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 mt-1 flex-shrink-0">1</div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 mb-2">Initial Consultation &amp; Site Analysis</h4>
+                  <p class="text-gray-700">Comprehensive site evaluation, lifestyle assessment, and design goal discussion to understand your vision and requirements.</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 mt-1 flex-shrink-0">2</div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 mb-2">Custom Design Development</h4>
+                  <p class="text-gray-700">Creation of detailed design plans, 3D renderings, and material specifications tailored to your space and preferences.</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 mt-1 flex-shrink-0">3</div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 mb-2">Material Selection &amp; Planning</h4>
+                  <p class="text-gray-700">Expert guidance in choosing materials, colors, and finishes that complement your home and meet your budget.</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 mt-1 flex-shrink-0">4</div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 mb-2">Site Preparation &amp; Construction</h4>
+                  <p class="text-gray-700">Professional excavation, grading, base preparation, and precise installation following industry best practices.</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 mt-1 flex-shrink-0">5</div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 mb-2">Finishing &amp; Landscape Integration</h4>
+                  <p class="text-gray-700">Final detailing, sealing, and seamless integration with surrounding landscape elements for a cohesive outdoor space.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="lg:col-span-1">
+          <!-- Contact Card -->
+          <div class="bg-amber-700 text-white rounded-lg p-6 mb-8">
+            <h3 class="text-xl font-bold mb-4">Ready to Design Your Dream Patio?</h3>
+            <p class="mb-6">Get a free design consultation and estimate for your custom patio project.</p>
+            <div class="space-y-3">
+              <a href="/contact" class="block bg-white text-amber-700 text-center py-3 px-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                Free Design Consultation
+              </a>
+              <a href="tel:+1234567890" class="block border-2 border-white text-center py-3 px-4 rounded-lg font-semibold hover:bg-white hover:text-amber-700 transition-colors">
+                Call (123) 456-7890
+              </a>
+            </div>
+          </div>
+
+          <!-- Design Options -->
+          <div class="bg-white rounded-lg shadow-lg p-6">
+            <h3 class="text-xl font-bold text-gray-900 mb-4">Design Options &amp; Materials</h3>
+            <div class="space-y-4">
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-2">Patio Materials</h4>
+                <ul class="text-sm text-gray-700 space-y-1">
+                  <li>• Natural stone pavers</li>
+                  <li>• Concrete pavers</li>
+                  <li>• Brick and clay pavers</li>
+                  <li>• Stamped concrete</li>
+                  <li>• Decorative aggregates</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-2">Design Features</h4>
+                <ul class="text-sm text-gray-700 space-y-1">
+                  <li>• Built-in seating areas</li>
+                  <li>• Fire pit integration</li>
+                  <li>• Water feature incorporation</li>
+                  <li>• Outdoor kitchen prep</li>
+                  <li>• Lighting design</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-2">Special Features</h4>
+                <ul class="text-sm text-gray-700 space-y-1">
+                  <li>• Pergola and shade structures</li>
+                  <li>• Retaining wall integration</li>
+                  <li>• Drainage solutions</li>
+                  <li>• Plant bed borders</li>
+                  <li>• Custom patterns &amp; borders</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose Terra Grade for Patio Design?</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">Our comprehensive approach to patio design and construction ensures beautiful, functional outdoor spaces that exceed expectations.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Custom Design</h3>
+          <p class="text-gray-600">Personalized designs that reflect your style and complement your property's unique characteristics.</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Expert Craftsmanship</h3>
+          <p class="text-gray-600">Professional installation techniques ensure durability, proper drainage, and long-lasting beauty.</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Premium Materials</h3>
+          <p class="text-gray-600">High-quality materials selected for beauty, durability, and compatibility with your climate and usage.</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Value Investment</h3>
+          <p class="text-gray-600">Professional patio design significantly increases property value while enhancing your outdoor lifestyle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16 bg-gradient-to-r from-amber-700 to-amber-800 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Transform Your Outdoor Space Today</h2>
+      <p class="text-xl mb-8 text-amber-100">
+        Contact Terra Grade for custom patio design and construction that brings your outdoor living dreams to life.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/contact" class="bg-white text-amber-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+          Start Your Design Project
+        </a>
+        <a href="tel:+1234567890" class="border-2 border-white text-white hover:bg-white hover:text-amber-700 px-8 py-4 rounded-lg font-semibold transition-colors">
+          Call (123) 456-7890
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>

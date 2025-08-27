@@ -1,0 +1,490 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Land Clearing Services - Terra Grade LLC"
+  description="Complete land clearing and site preparation services in Hilliard, FL. Professional vegetation removal including excavation, drainage and construction preparation."
+  keywords="land clearing, site preparation, excavation, drainage, vegetation removal, construction, Hilliard Florida, earthwork, grading"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-accent-50 to-secondary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/70"></div>
+      <div class="relative container-custom py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in-up">
+            <nav class="flex mb-6" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+              <li class="inline-flex items-center">
+                <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-500">Services</span>
+                </div>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-accent-500 font-medium">Land Clearing</span>
+                </div>
+              </li>
+            </ol>
+          </nav>
+          
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+              Land Clearing & <span class="bg-gradient-to-r from-accent-400 to-accent-500 bg-clip-text text-transparent">Site Preparation</span>
+            </h1>
+            <p class="text-xl text-secondary-600 mb-8 leading-relaxed">
+              Complete land clearing, vegetation removal and site preparation services for residential and commercial construction projects.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <Button variant="accent" size="lg" href="/contact">
+                Request Quote
+              </Button>
+              <Button variant="secondary" size="lg" href="tel:+19048134719">
+                Call: (904) 813-4719
+              </Button>
+            </div>
+          </div>
+          <div class="animate-fade-in-up animation-delay-200">
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247501/terra-grade/general/site-work-pic-1.jpg" 
+              alt="Professional land clearing and site preparation services" 
+              class="rounded-2xl shadow-2xl w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Main Content -->
+          <div class="lg:col-span-2">
+            <h2 class="text-3xl font-display font-bold text-secondary-900 mb-6">
+              Complete Land Clearing
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+              Proper land clearing is fundamental to the success of any construction project. At Terra Grade LLC, we offer comprehensive vegetation removal services that ensure a clean and prepared foundation for your project.
+            </p>
+            
+            <!-- Sub-services -->
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-4">
+                  Land Clearing Services Included:
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Tree and Brush Removal</h4>
+                      <p class="text-secondary-600 text-sm">Complete removal of trees, brush, and vegetation according to project specifications.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Stump Grinding</h4>
+                      <p class="text-secondary-600 text-sm">Professional stump removal and grinding for complete site preparation.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Debris Removal</h4>
+                      <p class="text-secondary-600 text-sm">Responsible handling and disposal of all cleared vegetation and debris.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Site Access</h4>
+                      <p class="text-secondary-600 text-sm">Creation of temporary and permanent site access roads.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Erosion Control</h4>
+                      <p class="text-secondary-600 text-sm">Implementation of measures to prevent soil erosion during clearing.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Environmental Compliance</h4>
+                      <p class="text-secondary-600 text-sm">Adherence to environmental regulations and sustainable practices.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Sidebar -->
+          <div class="lg:col-span-1">
+            <div class="bg-secondary-50 rounded-2xl p-8 sticky top-8">
+              <h3 class="text-xl font-display font-bold text-secondary-900 mb-6">
+                Why Choose Terra Grade?
+              </h3>
+              <div class="space-y-4">
+                <div class="flex items-start space-x-3">
+                  <div class="w-6 h-6 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-secondary-900 mb-1">Licensed & Insured</h4>
+                    <p class="text-secondary-600 text-sm">Fully licensed and insured for your protection and peace of mind.</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start space-x-3">
+                  <div class="w-6 h-6 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-secondary-900 mb-1">Modern Equipment</h4>
+                    <p class="text-secondary-600 text-sm">State-of-the-art machinery for efficient and precise clearing.</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start space-x-3">
+                  <div class="w-6 h-6 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-secondary-900 mb-1">Environmental Focus</h4>
+                    <p class="text-secondary-600 text-sm">Sustainable practices that protect the environment.</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start space-x-3">
+                  <div class="w-6 h-6 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-secondary-900 mb-1">Competitive Pricing</h4>
+                    <p class="text-secondary-600 text-sm">Fair and transparent pricing for all clearing projects.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="mt-8 pt-6 border-t border-secondary-200">
+                <h4 class="font-semibold text-secondary-900 mb-3">Ready to Start?</h4>
+                <p class="text-secondary-600 text-sm mb-4">Get a free estimate for your land clearing project today.</p>
+                <a href="/contact" class="inline-flex items-center justify-center w-full px-6 py-3 bg-accent-400 text-white font-semibold rounded-lg hover:bg-accent-500 transition-colors">
+                  Get Free Quote
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+            Our Land Clearing Process
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-3xl mx-auto">
+            We follow a systematic approach to ensure efficient and environmentally responsible land clearing.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">1</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
+              Site Assessment
+            </h3>
+            <p class="text-secondary-600">
+              Comprehensive evaluation of vegetation, terrain, and environmental factors.
+            </p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">2</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
+              Planning & Permits
+            </h3>
+            <p class="text-secondary-600">
+              Detailed planning and securing necessary permits for environmental compliance.
+            </p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">3</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
+              Clearing Execution
+            </h3>
+            <p class="text-secondary-600">
+              Safe and efficient removal of vegetation using specialized equipment.
+            </p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">4</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
+              Site Cleanup
+            </h3>
+            <p class="text-secondary-600">
+              Complete debris removal and site preparation for next construction phase.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Content Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img 
+              src="https://res.cloudinary.com/dxmhbzxkj/image/upload/v1735754535/terra-grade/general/site-work-pic-2.jpg" 
+              alt="Professional land clearing equipment" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+          <div>
+            <h2 class="text-3xl font-display font-bold text-secondary-900 mb-6">
+              Professional Equipment & Expertise
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+              Our experienced team utilizes state-of-the-art equipment and follows industry best practices to deliver safe, efficient, and environmentally responsible land clearing services.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-secondary-900 mb-1">Modern Equipment</h4>
+                  <p class="text-secondary-600 text-sm">Latest forestry and clearing machinery</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-secondary-900 mb-1">Certified Operators</h4>
+                  <p class="text-secondary-600 text-sm">Experienced and licensed professionals</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-secondary-900 mb-1">Safety First</h4>
+                  <p class="text-secondary-600 text-sm">Comprehensive safety protocols</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-secondary-900 mb-1">Eco-Friendly</h4>
+                  <p class="text-secondary-600 text-sm">Environmental protection measures</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Why Choose Our Services?
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We offer professional land clearing services with the highest standards of quality and safety.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Guaranteed Safety</h3>
+            <p class="text-secondary-600">We comply with all safety protocols and local regulations.</p>
+          </div>
+          
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Efficient Work</h3>
+            <p class="text-secondary-600">We complete land clearing projects quickly and efficiently.</p>
+          </div>
+          
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Environmental Responsibility</h3>
+            <p class="text-secondary-600">Responsible disposal of materials and recycling when possible.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Our Land Clearing Process
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We follow a systematic process to ensure safe and efficient land clearing operations.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">1</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Site Assessment</h3>
+            <p class="text-secondary-600">We inspect the site and plan the land clearing strategy.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">2</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Permits and Preparation</h3>
+            <p class="text-secondary-600">We obtain all necessary permits and prepare the work area.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">3</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Controlled Clearing</h3>
+            <p class="text-secondary-600">We execute land clearing following strict safety protocols.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">4</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Final Cleanup</h3>
+            <p class="text-secondary-600">We remove all debris and leave the site ready for the next phase.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-secondary-400 to-primary-400">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Need Land Clearing Services?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Trust our experts for your land clearing projects. Contact our professional team today.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="primary" size="lg" href="/contact">
+            Request Free Quote
+          </Button>
+          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-secondary-500">
+            Call: (904) 813-4719
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

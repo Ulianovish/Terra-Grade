@@ -1,0 +1,319 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Button from '../components/Button.astro';
+---
+
+<BaseLayout 
+  title="About Us - Terra Grade LLC"
+  description="Learn about Terra Grade LLC, leading construction and land development services company in Hilliard, FL. Our history, mission and commitment to excellence."
+  keywords="Terra Grade LLC, construction company, Hilliard Florida, land development, company history, mission values, professional contractors"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/80"></div>
+      <div class="relative container-custom py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in-up">
+            <nav class="flex mb-6" aria-label="Breadcrumb">
+              <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                <li class="inline-flex items-center">
+                  <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-primary-500 font-medium">About Us</span>
+                  </div>
+                </li>
+              </ol>
+            </nav>
+            
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+              About <span class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent">Terra Grade LLC</span>
+            </h1>
+            <p class="text-xl text-secondary-600 mb-8 leading-relaxed text-justify">
+              Terra Grade LLC may be a young company, but it's built on a solid foundation of experience, commitment, and quality. Established in 2024 and based in Hilliard, Florida, we specialize in grading, site preparation, and landscaping hardscape services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <Button variant="primary" size="lg" href="/contact">
+                Work with Us
+              </Button>
+              <Button variant="secondary" size="lg" href="/services">
+                View Our Services
+              </Button>
+            </div>
+          </div>
+          <div class="animate-fade-in-up animation-delay-200">
+            <img 
+              src="/images/general/Site Work Pic 11.webp" 
+              alt="Professional Terra Grade LLC team" 
+              class="rounded-2xl shadow-2xl w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img 
+              src="/images/services/grading/Grade Work Pic 20.webp" 
+              alt="Terra Grade LLC history" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+          <div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Our Story
+            </h2>
+            <div class="space-y-4 text-lg text-secondary-600 leading-relaxed text-justify">
+              <p>
+                Terra Grade LLC specializes in grading, site preparation, and landscaping hardscape services—including retaining walls, pavers, outdoor kitchens, and patios. While the company is new, the owners bring over 30 years of hands-on expertise in land development and construction.
+              </p>
+              <p>
+                Their extensive background ensures that every project is completed with precision, reliability, and long-term value. At Terra Grade, we take pride in transforming raw land into ready-to-build sites and creating outdoor spaces that are both functional and beautiful.
+              </p>
+              <p>
+                Whether it's preparing a lot for new construction or designing a backyard oasis, our team approaches every job with professionalism, attention to detail, and a deep respect for timelines and budgets. Our goal is simple: to deliver top-quality work that speaks for itself and build lasting relationships with our clients through trust, hard work, and results that exceed expectations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission and Values Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Our Mission and Values
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            Guided by solid principles and an unwavering commitment to excellence.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+          <!-- Mission -->
+          <div class="card bg-white text-justify">
+            <div class="w-16 h-16 bg-primary-400 rounded-full flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-secondary-900 mb-4">Our Mission</h3>
+            <p class="text-lg text-secondary-600 leading-relaxed text-justify">
+              To transform land and build dreams through the highest quality construction services, using advanced technology and a team of professionals committed to excellence and customer satisfaction.
+            </p>
+          </div>
+          
+          <!-- Vision -->
+          <div class="card bg-white text-justify">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-secondary-900 mb-4">Our Vision</h3>
+            <p class="text-lg text-secondary-600 leading-relaxed text-justify">
+              To be the leading company in land development and construction services in Florida, recognized for our innovation, integrity and commitment to the sustainable development of the communities we serve.
+            </p>
+          </div>
+        </div>
+        
+        <!-- Core Values -->
+        <div>
+          <h3 class="text-2xl font-display font-bold text-secondary-900 mb-8 text-center">Our Core Values</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="text-center">
+              <div class="w-12 h-12 bg-primary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <h4 class="font-display font-semibold text-secondary-900 mb-2">Quality</h4>
+              <p class="text-sm text-secondary-600">Excellence in every project, without exceptions.</p>
+            </div>
+            
+            <div class="text-center">
+              <div class="w-12 h-12 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                </svg>
+              </div>
+              <h4 class="font-display font-semibold text-secondary-900 mb-2">Integrity</h4>
+              <p class="text-sm text-secondary-600">Honesty and transparency in all our relationships.</p>
+            </div>
+            
+            <div class="text-center">
+              <div class="w-12 h-12 bg-primary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <h4 class="font-display font-semibold text-secondary-900 mb-2">Timeliness</h4>
+              <p class="text-sm text-secondary-600">Meeting deadlines and established commitments.</p>
+            </div>
+            
+            <div class="text-center">
+              <div class="w-12 h-12 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                </svg>
+              </div>
+              <h4 class="font-display font-semibold text-secondary-900 mb-2">Commitment</h4>
+              <p class="text-sm text-secondary-600">Total dedication to each client's success.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Service Area Section -->
+    <section class="section-padding bg-primary-50">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Serving Northeast Florida
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed text-justify">
+              From our base in Hilliard, FL, we proudly serve the communities of Nassau County and northeast Florida. We know the terrain, understand local regulations, and are committed to the sustainable development of our region.
+            </p>
+            
+            <div class="space-y-4 mb-8">
+              <div class="flex items-center space-x-3">
+                <svg class="w-6 h-6 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Licensed and insured in Florida</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-6 h-6 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Deep knowledge of local regulations</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-6 h-6 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Commitment to the local community</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-6 h-6 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Quick response and personalized service</span>
+              </div>
+            </div>
+            
+            <Button variant="primary" size="lg" href="/contact">
+              Contact Us Today
+            </Button>
+          </div>
+          
+          <div>
+            <img 
+              src="/images/services/landscape/Landscape Pic 1.webp" 
+              alt="Hilliard, Florida service area" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications and Awards Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Certifications and Recognition
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            Our commitment to excellence is backed by professional certifications and industry recognition.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-10 h-10 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-secondary-900 mb-2">Florida License</h3>
+            <p class="text-sm text-secondary-600">Licensed and registered contractor in the state of Florida</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-20 h-20 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-10 h-10 text-accent-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-secondary-900 mb-2">Fully Insured</h3>
+            <p class="text-sm text-secondary-600">General liability and workers' compensation insurance</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-10 h-10 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-secondary-900 mb-2">BBB Member</h3>
+            <p class="text-sm text-secondary-600">Accredited member of the Better Business Bureau</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-20 h-20 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-10 h-10 text-accent-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-secondary-900 mb-2">OSHA Certification</h3>
+            <p class="text-sm text-secondary-600">Occupational safety and health certification</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-primary-400 to-accent-400">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready to Work with Us?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Discover why Terra Grade LLC is the preferred choice for construction and land development projects in Florida. Contact us today for a free consultation.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Consultation
+          </Button>
+          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-primary-500">
+            Call: (904) 813-4719
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

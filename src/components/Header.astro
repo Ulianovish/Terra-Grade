@@ -1,0 +1,220 @@
+---
+// No props needed for this component
+---
+
+<header class="bg-white shadow-lg sticky top-0 z-50">
+  <nav class="container-custom">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="/" class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-accent-400 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-xl">TG</span>
+          </div>
+          <div class="hidden sm:block">
+            <span class="text-2xl font-display font-bold text-primary-500">Terra Grade</span>
+            <div class="text-xs text-secondary-600 font-medium tracking-wide">LLC</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:block">
+        <div class="ml-10 flex items-baseline space-x-8">
+          <a href="/" class="nav-link text-secondary-900 hover:text-primary-500 px-3 py-2 text-sm font-medium transition-colors duration-200">Home</a>
+          <a href="/about" class="nav-link text-secondary-600 hover:text-primary-500 px-3 py-2 text-sm font-medium transition-colors duration-200">About</a>
+          <div class="relative group">
+            <button class="nav-link text-secondary-600 hover:text-primary-500 px-3 py-2 text-sm font-medium transition-colors duration-200 flex items-center">
+              Services
+              <svg class="ml-1 h-4 w-4 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <!-- Dropdown Menu -->
+            <div class="absolute left-0 mt-2 w-80 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div class="py-2">
+                <!-- Sitework & Grading Section -->
+                <div class="px-4 py-2 border-b border-secondary-100">
+                  <div class="text-xs font-semibold text-secondary-400 uppercase tracking-wide">Sitework & Grading</div>
+                </div>
+                <a href="/services/land-clearing" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Land Clearing</div>
+                  <div class="text-xs text-secondary-500">Site preparation & clearing</div>
+                </a>
+                <a href="/services/site-preparation" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Site Preparation & Grading</div>
+                  <div class="text-xs text-secondary-500">Professional land grading</div>
+                </a>
+                <a href="/services/excavation" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Excavation & Backfilling</div>
+                  <div class="text-xs text-secondary-500">Earth moving & excavation</div>
+                </a>
+                <a href="/services/drainage" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Drainage Solutions</div>
+                  <div class="text-xs text-secondary-500">Water management systems</div>
+                </a>
+                <a href="/services/asphalt-concrete" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Asphalt & Concrete Installation</div>
+                  <div class="text-xs text-secondary-500">Paving & concrete work</div>
+                </a>
+                <a href="/services/demolition" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200">
+                  <div class="font-medium">Demolition</div>
+                  <div class="text-xs text-secondary-500">Structure removal services</div>
+                </a>
+                
+                <!-- Landscape Hardscape Section -->
+                <div class="px-4 py-2 border-b border-t border-secondary-100 mt-2">
+                  <div class="text-xs font-semibold text-secondary-400 uppercase tracking-wide">Landscape Hardscape</div>
+                </div>
+                <a href="/services/retaining-walls" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-accent-50 hover:text-accent-600 transition-colors duration-200">
+                  <div class="font-medium">Retaining Wall Construction</div>
+                  <div class="text-xs text-secondary-500">Residential & commercial walls</div>
+                </a>
+                <a href="/services/paver-installations" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-accent-50 hover:text-accent-600 transition-colors duration-200">
+                  <div class="font-medium">Custom Paver Installations</div>
+                  <div class="text-xs text-secondary-500">Beautiful paver designs</div>
+                </a>
+                <a href="/services/patio-design" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-accent-50 hover:text-accent-600 transition-colors duration-200">
+                  <div class="font-medium">Patio Design & Build</div>
+                  <div class="text-xs text-secondary-500">Custom outdoor spaces</div>
+                </a>
+                <a href="/services/outdoor-kitchens" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-accent-50 hover:text-accent-600 transition-colors duration-200">
+                  <div class="font-medium">Outdoor Kitchens & BBQ Areas</div>
+                  <div class="text-xs text-secondary-500">Complete outdoor cooking spaces</div>
+                </a>
+                <a href="/services/fire-pits" class="block px-4 py-2 text-sm text-secondary-700 hover:bg-accent-50 hover:text-accent-600 transition-colors duration-200">
+                  <div class="font-medium">Fire Pits & Seating Areas</div>
+                  <div class="text-xs text-secondary-500">Cozy outdoor gathering spaces</div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="/portfolio" class="nav-link text-secondary-600 hover:text-primary-500 px-3 py-2 text-sm font-medium transition-colors duration-200">Portfolio</a>
+          <a href="/contact" class="nav-link text-secondary-600 hover:text-primary-500 px-3 py-2 text-sm font-medium transition-colors duration-200">Contact</a>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="hidden md:block">
+        <a href="/contact" class="btn-primary">
+          Free Quote
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button type="button" class="mobile-menu-button bg-primary-50 inline-flex items-center justify-center p-2 rounded-md text-primary-500 hover:text-primary-600 hover:bg-primary-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500 transition-colors duration-200" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <!-- Hamburger icon -->
+          <svg class="hamburger-icon block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <!-- Close icon -->
+          <svg class="close-icon hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu hidden md:hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-secondary-200">
+        <a href="/" class="text-secondary-900 hover:text-primary-500 block px-3 py-2 text-base font-medium transition-colors duration-200">Home</a>
+        <a href="/about" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-base font-medium transition-colors duration-200">About</a>
+        
+        <!-- Mobile Services Submenu -->
+        <div class="space-y-1">
+          <button class="mobile-services-toggle text-secondary-600 hover:text-primary-500 w-full text-left px-3 py-2 text-base font-medium transition-colors duration-200 flex items-center justify-between">
+            Services
+            <svg class="mobile-services-arrow h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="mobile-services-menu hidden pl-6 space-y-1">
+            <a href="/services/grading" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-sm transition-colors duration-200">Land Grading</a>
+            <a href="/services/site-preparation" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-sm transition-colors duration-200">Site Preparation</a>
+            <a href="/services/excavation" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-sm transition-colors duration-200">Excavation</a>
+          </div>
+        </div>
+        
+        <a href="/portfolio" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-base font-medium transition-colors duration-200">Portfolio</a>
+        <a href="/contact" class="text-secondary-600 hover:text-primary-500 block px-3 py-2 text-base font-medium transition-colors duration-200">Contact</a>
+        
+        <!-- Mobile CTA -->
+        <div class="pt-4 pb-2">
+          <a href="/contact" class="btn-primary w-full text-center">
+            Free Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const mobileMenuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const hamburgerIcon = document.querySelector('.hamburger-icon');
+    const closeIcon = document.querySelector('.close-icon');
+    
+    if (mobileMenuButton && mobileMenu) {
+      mobileMenuButton.addEventListener('click', function() {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        
+        if (isOpen) {
+          mobileMenu.classList.add('hidden');
+          hamburgerIcon?.classList.remove('hidden');
+          closeIcon?.classList.add('hidden');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          hamburgerIcon?.classList.add('hidden');
+          closeIcon?.classList.remove('hidden');
+        }
+      });
+    }
+    
+    // Mobile services submenu toggle
+    const servicesToggle = document.querySelector('.mobile-services-toggle');
+    const servicesMenu = document.querySelector('.mobile-services-menu');
+    const servicesArrow = document.querySelector('.mobile-services-arrow');
+    
+    if (servicesToggle && servicesMenu) {
+      servicesToggle.addEventListener('click', function() {
+        const isOpen = !servicesMenu.classList.contains('hidden');
+        
+        if (isOpen) {
+          servicesMenu.classList.add('hidden');
+          servicesArrow?.classList.remove('rotate-180');
+        } else {
+          servicesMenu.classList.remove('hidden');
+          servicesArrow?.classList.add('rotate-180');
+        }
+      });
+    }
+  });
+</script>
+
+<style>
+  .nav-link {
+    position: relative;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 50%;
+    background-color: theme('colors.primary.500');
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+  }
+  
+  .nav-link:hover::after {
+    width: 100%;
+  }
+</style>

@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout 
+  title="Terms of Service - Terra Grade LLC"
+  description="Terms and conditions of service for Terra Grade LLC. Learn about our policies and conditions for construction services in Hilliard, FL."
+  keywords="terms of service, conditions, Terra Grade LLC, construction policies, Hilliard Florida"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/80"></div>
+      <div class="relative container-custom py-20">
+        <div class="text-center max-w-4xl mx-auto">
+          <nav class="flex justify-center mb-6" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+              <li class="inline-flex items-center">
+                <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-accent-500 font-medium">Terms of Service</span>
+                </div>
+              </li>
+            </ol>
+          </nav>
+          
+          <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+            Terms of Service
+          </h1>
+          <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+            These terms and conditions govern the use of our services and establish the rights and responsibilities between Terra Grade LLC and our clients.
+          </p>
+          <p class="text-sm text-secondary-500">
+            Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terms Content -->
+    <section class="section-padding bg-white">
+      <div class="container-custom max-w-4xl mx-auto">
+        <div class="prose prose-lg max-w-none">
+          
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">1. Acceptance of Terms</h2>
+          <p class="text-secondary-700 mb-8">
+            By contracting our services, requesting a quote, or using our website, you agree to be bound by these terms and conditions. If you do not agree with any of these terms, you should not use our services.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">2. Service Description</h2>
+          <p class="text-secondary-700 mb-4">
+            Terra Grade LLC provides construction and land development services, including but not limited to:
+          </p>
+          <ul class="list-disc pl-6 mb-8 text-secondary-700">
+            <li>Land grading and site preparation</li>
+            <li>Excavation services</li>
+            <li>Construction site preparation</li>
+            <li>Drainage system installation</li>
+            <li>Demolition services</li>
+            <li>Road and access construction</li>
+          </ul>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">3. Quotes and Contracts</h2>
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">3.1 Quotes</h3>
+          <ul class="list-disc pl-6 mb-6 text-secondary-700">
+            <li>Quotes are free and valid for 30 days</li>
+            <li>Prices may vary based on site conditions</li>
+            <li>Final quotes require site inspection</li>
+          </ul>
+          
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">3.2 Contracts</h3>
+          <ul class="list-disc pl-6 mb-8 text-secondary-700">
+            <li>All work requires a signed contract</li>
+            <li>Changes to work scope must be approved in writing</li>
+            <li>Contracts include estimated completion schedules</li>
+          </ul>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">4. Payment and Billing</h2>
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">4.1 Payment Terms</h3>
+          <ul class="list-disc pl-6 mb-6 text-secondary-700">
+            <li>A 25% deposit is required before starting work</li>
+            <li>Payments are made according to the schedule agreed in the contract</li>
+            <li>Final payment is due upon project completion</li>
+            <li>Overdue payments are subject to 1.5% monthly interest charges</li>
+          </ul>
+          
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">4.2 Payment Methods</h3>
+          <p class="text-secondary-700 mb-8">
+            We accept cash, checks, bank transfers, and major credit cards. Credit card payments may be subject to a 3% processing fee.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">5. Client Responsibilities</h2>
+          <ul class="list-disc pl-6 mb-8 text-secondary-700">
+            <li>Provide safe and unobstructed access to the work site</li>
+            <li>Obtain all necessary permits before work begins</li>
+            <li>Mark all underground utilities before start</li>
+            <li>Provide accurate information about site conditions</li>
+            <li>Keep the work area free from interference</li>
+          </ul>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">6. Warranties and Limitations</h2>
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">6.1 Work Warranty</h3>
+          <p class="text-secondary-700 mb-6">
+            We guarantee our work for a period of 12 months against workmanship defects. This warranty does not cover damage caused by extreme weather conditions, natural soil settlement, or unauthorized modifications.
+          </p>
+          
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">6.2 Limitation of Liability</h3>
+          <p class="text-secondary-700 mb-8">
+            Our total liability will not exceed the contract value. We are not responsible for indirect, incidental, or consequential damages.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">7. Insurance and Licenses</h2>
+          <p class="text-secondary-700 mb-8">
+            Terra Grade LLC is fully insured and licensed to operate in the state of Florida. We maintain general liability insurance and workers' compensation as required by law.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">8. Force Majeure</h2>
+          <p class="text-secondary-700 mb-8">
+            We will not be responsible for delays or non-performance caused by circumstances beyond our control, including but not limited to severe weather conditions, natural disasters, government acts, or material shortages.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">9. Cancellation and Termination</h2>
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">9.1 Client Cancellation</h3>
+          <ul class="list-disc pl-6 mb-6 text-secondary-700">
+            <li>Clients may cancel with 48 hours written notice</li>
+            <li>Charges will apply for work already completed and materials ordered</li>
+            <li>Deposits may be non-refundable depending on circumstances</li>
+          </ul>
+          
+          <h3 class="text-xl font-semibold text-secondary-900 mb-3">9.2 Termination by Terra Grade LLC</h3>
+          <p class="text-secondary-700 mb-8">
+            We reserve the right to terminate a contract for non-payment, unsafe site conditions, or breach of these terms.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">10. Dispute Resolution</h2>
+          <p class="text-secondary-700 mb-8">
+            Any disputes will be resolved through mediation or arbitration in Nassau County, Florida, according to the rules of the American Arbitration Association. Florida law will govern these terms.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">11. Modifications</h2>
+          <p class="text-secondary-700 mb-8">
+            We reserve the right to modify these terms at any time. Changes will take effect immediately upon posting on our website. It is the client's responsibility to review these terms periodically.
+          </p>
+
+          <h2 class="text-2xl font-display font-bold text-secondary-900 mb-4">12. Contact Information</h2>
+          <p class="text-secondary-700 mb-4">
+            For questions about these terms of service, you can contact us:
+          </p>
+          <div class="bg-secondary-50 p-6 rounded-lg mb-8">
+            <p class="text-secondary-700 mb-2"><strong>Terra Grade LLC</strong></p>
+            <p class="text-secondary-700 mb-2">Hilliard, FL 32046</p>
+            <p class="text-secondary-700 mb-2">Nassau County, Florida</p>
+            <p class="text-secondary-700 mb-2">Phone: <a href="tel:+19048134719" class="text-accent-500 hover:text-accent-600">(904) 813-4719</a></p>
+            <p class="text-secondary-700 mb-2">Email: <a href="mailto:info@terragrade.com" class="text-accent-500 hover:text-accent-600">info@terragrade.com</a></p>
+            <p class="text-secondary-700">Contractor License: [License Number]</p>
+          </div>
+
+          <div class="bg-accent-50 border-l-4 border-accent-400 p-6 mt-8">
+            <p class="text-accent-800">
+              <strong>Legal Notice:</strong> These terms constitute a binding legal agreement. By contracting our services, you agree to comply with all terms and conditions set forth herein. We recommend reading carefully before proceeding.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

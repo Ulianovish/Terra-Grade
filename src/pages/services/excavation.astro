@@ -1,0 +1,347 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Excavation Services - Terra Grade LLC"
+  description="Professional excavation services in Hilliard, FL. Excavation for foundations, trenches, pools and commercial projects with specialized equipment."
+  keywords="excavation, foundations, trenches, pools, commercial excavation, Hilliard Florida, excavation services, earthwork"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/70"></div>
+      <div class="relative container-custom py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in-up">
+            <nav class="flex mb-6" aria-label="Breadcrumb">
+              <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                <li class="inline-flex items-center">
+                  <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-secondary-500">Services</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-primary-500 font-medium">Excavation</span>
+                  </div>
+                </li>
+              </ol>
+            </nav>
+            
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+              <span class="bg-gradient-to-r from-primary-400 to-primary-500 bg-clip-text text-transparent">Excavation</span> & Backfill
+            </h1>
+            <p class="text-xl text-secondary-600 mb-8 leading-relaxed">
+              Specialized excavation, earthmoving and backfill services for foundations, trenches and commercial projects with state-of-the-art equipment.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <Button variant="primary" size="lg" href="/contact">
+                Request Quote
+              </Button>
+              <Button variant="secondary" size="lg" href="tel:+19048134719">
+                Call: (904) 813-4719
+              </Button>
+            </div>
+          </div>
+          <div class="animate-fade-in-up animation-delay-200">
+            <img 
+              src="https://res.cloudinary.com/dxmhbzxkj/image/upload/v1735754535/terra-grade/general/site-work-pic-21.jpg" 
+              alt="Professional excavation and backfill services" 
+              class="rounded-2xl shadow-2xl w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Main Content -->
+          <div class="lg:col-span-2">
+            <h2 class="text-3xl font-display font-bold text-secondary-900 mb-6">
+              Specialized Excavation and Professional Backfill
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+              With years of experience in excavation, Terra Grade LLC offers comprehensive excavation and backfill services for residential and commercial projects. We use modern equipment and advanced techniques to ensure precision and efficiency in every project.
+            </p>
+            
+            <!-- Types of Excavation -->
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-4">
+                  Types of Excavation We Perform:
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Foundation Excavation</h4>
+                      <p class="text-secondary-600 text-sm">Precise excavation for foundations of houses, buildings and commercial structures.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Pool Excavation</h4>
+                      <p class="text-secondary-600 text-sm">Specialized excavation for residential and commercial pool installation.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Trenches and Ditches</h4>
+                      <p class="text-secondary-600 text-sm">Trench excavation for utilities, drainage and underground systems.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Basement Excavation</h4>
+                      <p class="text-secondary-600 text-sm">Deep excavation for basements and underground spaces.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Emergency Excavation</h4>
+                      <p class="text-secondary-600 text-sm">Urgent excavation services for repairs and emergencies.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Selective Demolition</h4>
+                      <p class="text-secondary-600 text-sm">Controlled demolition and removal of existing structures.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Equipment and Capabilities -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Our Capabilities
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Specialized Equipment</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• 20 to 50-ton excavators</li>
+                      <li>• Mini excavators for tight spaces</li>
+                      <li>• Multifunctional backhoes</li>
+                      <li>• Drilling equipment</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Additional Services</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• Material removal and transport</li>
+                      <li>• Soil classification</li>
+                      <li>• Specialized compaction</li>
+                      <li>• Drainage system installation</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Safety and Standards -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Safety and Standards
+                </h3>
+                <div class="bg-primary-50 rounded-xl p-6">
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-3">Safety Protocols</h4>
+                      <ul class="space-y-2 text-secondary-600">
+                        <li>• Certified and trained operators</li>
+                        <li>• Daily equipment inspection</li>
+                        <li>• OSHA compliance</li>
+                        <li>• Complete liability insurance</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-3">Quality Control</h4>
+                      <ul class="space-y-2 text-secondary-600">
+                        <li>• Precise GPS measurements</li>
+                        <li>• Constant technical supervision</li>
+                        <li>• Detailed progress documentation</li>
+                        <li>• Warranty on all work</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Process -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Excavation Process
+                </h3>
+                <div class="space-y-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Evaluation and Planning</h4>
+                      <p class="text-secondary-600">Site analysis, underground utility identification and excavation plan development.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Marking and Preparation</h4>
+                      <p class="text-secondary-600">Precise marking of excavation area and work site preparation.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">3</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Controlled Excavation</h4>
+                      <p class="text-secondary-600">Systematic excavation following technical specifications and safety measures.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-primary-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">4</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Finishing and Cleanup</h4>
+                      <p class="text-secondary-600">Final excavation finishing and complete cleanup of the work area.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Sidebar -->
+          <div class="lg:col-span-1">
+            <!-- Contact Card -->
+            <div class="card mb-8">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Need Excavation?
+              </h3>
+              <p class="text-secondary-600 mb-6">
+                Contact us for a free evaluation of your excavation project.
+              </p>
+              <div class="space-y-3">
+                <Button variant="primary" fullWidth href="/contact">
+                  Request Quote
+                </Button>
+                <Button variant="outline" fullWidth href="tel:+19048134719">
+                  Call Now
+                </Button>
+              </div>
+            </div>
+            
+            <!-- Service Areas -->
+            <div class="card mb-8">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Service Areas
+              </h3>
+              <ul class="space-y-2 text-secondary-600">
+                <li>• Hilliard, FL</li>
+                <li>• Fernandina Beach, FL</li>
+                <li>• Yulee, FL</li>
+                <li>• Callahan, FL</li>
+                <li>• Nassau County</li>
+                <li>• Northeast Florida</li>
+              </ul>
+            </div>
+            
+            <!-- Emergency Services -->
+            <div class="card bg-accent-50 border-accent-200">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Emergency Services
+              </h3>
+              <p class="text-secondary-600 mb-4">
+                Available 24/7 for emergency excavation and urgent repairs.
+              </p>
+              <Button variant="accent" fullWidth href="tel:+19048134719">
+                Emergency Call
+              </Button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-primary-400 to-primary-500">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready to Start Your Excavation?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Get a free quote for your excavation project. We work with precision and efficiency to complete your project on time.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Quote
+          </Button>
+          <Button variant="outline" size="lg" href="/services" class="border-white text-white hover:bg-white hover:text-primary-500">
+            View Other Services
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

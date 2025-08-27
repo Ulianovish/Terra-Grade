@@ -1,0 +1,725 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Construction Services - Terra Grade LLC"
+  description="Complete construction services in Hilliard, FL. Land grading, excavation, site preparation and more. Professional contractors with experience."
+  keywords="construction services, land grading, excavation, site preparation, contractors, Hilliard Florida, construction services"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/80"></div>
+      <div class="relative container-custom py-20">
+        <div class="text-center max-w-4xl mx-auto">
+          <nav class="flex justify-center mb-6" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+              <li class="inline-flex items-center">
+                <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-primary-500 font-medium">Services</span>
+                </div>
+              </li>
+            </ol>
+          </nav>
+          
+          <h1 class="text-4xl md:text-6xl font-display font-bold text-secondary-900 mb-6 leading-tight animate-fade-in-up">
+            Professional <span class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent">Construction Services</span>
+          </h1>
+          <p class="text-xl text-secondary-600 mb-8 leading-relaxed animate-fade-in-up animation-delay-200">
+            Specialists in sitework, grading, and landscape hardscape services for residential and commercial projects in Hilliard, FL and surrounding areas. From initial site preparation to final finishing, we deliver quality results.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-300">
+            <Button variant="primary" size="lg" href="/contact">
+              Request Free Quote
+            </Button>
+            <Button variant="secondary" size="lg" href="tel:+19048134719">
+              Call: (904) 813-4719
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Specialized Services
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We have the experience, equipment and qualified personnel to handle projects of any size.
+          </p>
+        </div>
+        
+        <!-- Sitework & Grading Services -->
+        <div class="mb-16">
+          <div class="text-center mb-12">
+            <div class="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-full mb-4">
+              <svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl md:text-3xl font-display font-bold text-secondary-900 mb-2">Sitework & Grading</h3>
+            <p class="text-lg text-secondary-600">Professional site preparation and earthwork services</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            <!-- Land Clearing -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-1.jpg" 
+                    alt="Land clearing services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
+                Land Clearing
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Professional land clearing services to prepare your property for development.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Tree removal
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Brush clearing
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Debris removal
+                </li>
+              </ul>
+              <Button variant="primary" fullWidth href="/contact">
+                Get Quote
+              </Button>
+            </div>
+            
+            <!-- Site Preparation & Grading -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/grading/grade-work-pic-1.jpg" 
+                    alt="Site preparation and grading services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
+                Site Preparation & Grading
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Precision grading and site preparation for construction projects.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Precision grading
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Site leveling
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Foundation prep
+                </li>
+              </ul>
+              <Button variant="primary" fullWidth href="/services/grading">
+                Learn More
+              </Button>
+            </div>
+          
+            <!-- Excavation & Backfilling -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-21.jpg" 
+                    alt="Excavation and backfilling services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
+                Excavation & Backfilling
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Professional excavation and earthmoving services for all project types.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Foundation excavation
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Trenching
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Backfilling
+                </li>
+              </ul>
+              <Button variant="primary" fullWidth href="/services/excavation">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Drainage Solutions -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/grading/ditch-paving-pic-10.webp" 
+                    alt="Drainage solutions services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+                Drainage Solutions
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Comprehensive drainage systems and stormwater management solutions.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Drainage channels
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Retention systems
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Stormwater management
+                </li>
+              </ul>
+              <Button variant="secondary" fullWidth href="/services/drainage">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Asphalt & Concrete Installation -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-9.jpg" 
+                    alt="Asphalt and concrete installation services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-accent-500 transition-colors">
+                Asphalt & Concrete Installation
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Professional paving and concrete installation for driveways and parking areas.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Asphalt paving
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Concrete curbing
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Parking lots
+                </li>
+              </ul>
+              <Button variant="accent" fullWidth href="/services/asphalt-concrete">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Demolition -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-1.jpg" 
+                    alt="Demolition services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+                Demolition
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Safe and efficient demolition services for residential and commercial projects.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Controlled demolition
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Debris removal
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Site cleanup
+                </li>
+              </ul>
+              <Button variant="secondary" fullWidth href="/services/demolition">
+                Learn More
+              </Button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Landscape Hardscape Section -->
+        <div class="mb-16">
+          <div class="text-center mb-12">
+            <h3 class="text-3xl font-display font-bold text-secondary-900 mb-4">
+              Landscape Hardscape
+            </h3>
+            <p class="text-lg text-secondary-600 max-w-3xl mx-auto">
+              Transform your outdoor spaces with our comprehensive landscape hardscape solutions for residential and commercial properties.
+            </p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Residential and Commercial -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-15.jpg" 
+                    alt="Residential and commercial landscape services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
+                Residential and Commercial
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Complete landscape hardscape solutions for both residential and commercial properties.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Residential projects
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Commercial properties
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Custom design
+                </li>
+              </ul>
+              <Button variant="primary" fullWidth href="/services/residential-commercial">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Retaining Wall Construction -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-12.jpg" 
+                    alt="Retaining wall construction services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+                Retaining Wall Construction
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Durable and attractive retaining walls for erosion control and landscape design.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Block retaining walls
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Stone walls
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Erosion control
+                </li>
+              </ul>
+              <Button variant="secondary" fullWidth href="/services/retaining-walls">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Custom Paver Installations -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-18.jpg" 
+                    alt="Custom paver installation services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-accent-500 transition-colors">
+                Custom Paver Installations
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Beautiful and durable paver installations for driveways, walkways, and patios.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Driveway pavers
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Walkway pavers
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Custom patterns
+                </li>
+              </ul>
+              <Button variant="accent" fullWidth href="/services/paver-installations">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Patio Design & Build -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-16.jpg" 
+                    alt="Patio design and build services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
+                Patio Design & Build
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Custom patio design and construction to create your perfect outdoor living space.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Custom design
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Material selection
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Professional installation
+                </li>
+              </ul>
+              <Button variant="primary" fullWidth href="/services/patio-design">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Outdoor Kitchens & BBQ Areas -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-19.jpg" 
+                    alt="Outdoor kitchen and BBQ area services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+                Outdoor Kitchens & BBQ Areas
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Complete outdoor kitchen and BBQ area construction for entertaining and cooking outdoors.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Outdoor kitchens
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  BBQ islands
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Entertainment areas
+                </li>
+              </ul>
+              <Button variant="secondary" fullWidth href="/services/outdoor-kitchens">
+                Learn More
+              </Button>
+            </div>
+            
+            <!-- Fire Pits & Seating Areas -->
+            <div class="card group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div class="mb-6">
+                <img 
+                    src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_400,h_300,q_auto:good,f_auto/terra-grade/general/site-work-pic-20.jpg" 
+                    alt="Fire pit and seating area services" 
+                    class="w-full h-48 object-cover rounded-lg"
+                />
+              </div>
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-accent-500 transition-colors">
+                Fire Pits & Seating Areas
+              </h4>
+              <p class="text-secondary-600 mb-4">
+                Custom fire pits and seating areas to create cozy outdoor gathering spaces.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Custom fire pits
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Seating walls
+                </li>
+                <li class="flex items-center text-sm text-secondary-600">
+                  <svg class="w-4 h-4 text-accent-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  Gathering spaces
+                </li>
+              </ul>
+              <Button variant="accent" fullWidth href="/services/fire-pits">
+                Learn More
+              </Button>
+            </div>
+          </div>
+        </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Why Choose Terra Grade LLC?
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We are your reliable partner for all your construction and land development projects.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Proven Experience</h3>
+            <p class="text-secondary-600">Years of experience in construction and land development projects.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Modern Equipment</h3>
+            <p class="text-secondary-600">State-of-the-art machinery to guarantee efficiency and quality.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">On-Time Delivery</h3>
+            <p class="text-secondary-600">We meet established deadlines without compromising quality.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Fully Insured</h3>
+            <p class="text-secondary-600">Licensed, insured and bonded for your peace of mind.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Service Areas
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8">
+              We serve Hilliard, FL and surrounding communities with complete construction and land development services.
+            </p>
+            
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Hilliard, FL</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Fernandina Beach, FL</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Yulee, FL</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Callahan, FL</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Nassau County</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                </svg>
+                <span class="text-secondary-700">Northeast Florida</span>
+              </div>
+            </div>
+            
+            <Button variant="primary" size="lg" href="/contact">
+              Check Availability in Your Area
+            </Button>
+          </div>
+          
+          <div>
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/c_fill,w_600,h_400,q_auto:good,f_auto/terra-grade/general/site-work-pic-3.jpg" 
+              alt="Service areas in Florida" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-primary-400 to-accent-400">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready to Start Your Project?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Get a free quote for your project. Our team of experts is ready to help you turn your vision into reality.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Quote
+          </Button>
+          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-primary-500">
+            Call: (904) 813-4719
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

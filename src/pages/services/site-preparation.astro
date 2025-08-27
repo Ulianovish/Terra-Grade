@@ -1,0 +1,329 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Site Preparation Services - Terra Grade LLC"
+  description="Complete site preparation services in Hilliard, FL. Professional land development including excavation, drainage and construction preparation."
+  keywords="site preparation, excavation, drainage, land development, construction, Hilliard Florida, earthwork, grading"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-accent-50 to-secondary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/70"></div>
+      <div class="relative container-custom py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in-up">
+            <nav class="flex mb-6" aria-label="Breadcrumb">
+              <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                <li class="inline-flex items-center">
+                  <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-secondary-500">Services</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-accent-500 font-medium">Site Preparation</span>
+                  </div>
+                </li>
+              </ol>
+            </nav>
+            
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+              Site Preparation & <span class="bg-gradient-to-r from-accent-400 to-accent-500 bg-clip-text text-transparent">Grading</span>
+            </h1>
+            <p class="text-xl text-secondary-600 mb-8 leading-relaxed">
+              Complete land clearing, grading and site preparation services for residential and commercial construction projects.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <Button variant="accent" size="lg" href="/contact">
+                Request Quote
+              </Button>
+              <Button variant="secondary" size="lg" href="tel:+19048134719">
+                Call: (904) 813-4719
+              </Button>
+            </div>
+          </div>
+          <div class="animate-fade-in-up animation-delay-200">
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247501/terra-grade/general/site-work-pic-1.jpg" 
+              alt="Professional site preparation and grading services" 
+              class="rounded-2xl shadow-2xl w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Main Content -->
+          <div class="lg:col-span-2">
+            <h2 class="text-3xl font-display font-bold text-secondary-900 mb-6">
+              Complete Site Preparation
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+              Proper site preparation is fundamental to the success of any construction project. At Terra Grade LLC, we offer comprehensive land development services that ensure a solid and durable foundation for your project.
+            </p>
+            
+            <!-- Sub-services -->
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-4">
+                  Preparation Services Included:
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Excavation and Earthwork</h4>
+                      <p class="text-secondary-600 text-sm">Removal and redistribution of earth according to project specifications.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Drainage Systems</h4>
+                      <p class="text-secondary-600 text-sm">Installation of drainage systems for proper water management.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Soil Compaction</h4>
+                      <p class="text-secondary-600 text-sm">Professional compaction to create a stable and durable foundation.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Access Roads</h4>
+                      <p class="text-secondary-600 text-sm">Construction of temporary and permanent site access roads.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Erosion Control</h4>
+                      <p class="text-secondary-600 text-sm">Implementation of measures to prevent soil erosion.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Utility Preparation</h4>
+                      <p class="text-secondary-600 text-sm">Preparation for installation of public services and utilities.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Types of Projects -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Types of Projects We Handle
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Residential Projects</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• New home preparation</li>
+                      <li>• Residential subdivisions</li>
+                      <li>• Home additions</li>
+                      <li>• Pool installation</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Commercial Projects</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• Shopping centers</li>
+                      <li>• Office buildings</li>
+                      <li>• Industrial facilities</li>
+                      <li>• Parking lots</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Process -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Our Preparation Process
+                </h3>
+                <div class="space-y-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Site Analysis</h4>
+                      <p class="text-secondary-600">Complete evaluation of terrain, including topography, soil type and drainage conditions.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Detailed Planning</h4>
+                      <p class="text-secondary-600">Development of technical plans that comply with local regulations and project specifications.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">3</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Permits and Approvals</h4>
+                      <p class="text-secondary-600">Management of necessary permits and coordination with local authorities.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">4</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Project Execution</h4>
+                      <p class="text-secondary-600">Professional implementation following established schedule and quality standards.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Sidebar -->
+          <div class="lg:col-span-1">
+            <!-- Contact Card -->
+            <div class="card mb-8">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Need to Prepare Your Site?
+              </h3>
+              <p class="text-secondary-600 mb-6">
+                Contact us for a complete evaluation of your development project.
+              </p>
+              <div class="space-y-3">
+                <Button variant="accent" fullWidth href="/contact">
+                  Request Quote
+                </Button>
+                <Button variant="outline" fullWidth href="tel:+19048134719">
+                  Call Now
+                </Button>
+              </div>
+            </div>
+            
+            <!-- Equipment -->
+            <div class="card">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Our Equipment
+              </h3>
+              <ul class="space-y-3">
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">State-of-the-art excavators</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Specialized compactors</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Drainage equipment</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Surveying tools</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Transport trucks</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-accent-400 to-accent-500">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready to Prepare Your Site?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Get a complete evaluation and free quote for your site preparation project. We guarantee a solid foundation for your construction.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Evaluation
+          </Button>
+          <Button variant="outline" size="lg" href="/services" class="border-white text-white hover:bg-white hover:text-accent-500">
+            View Other Services
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

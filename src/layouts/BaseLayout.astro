@@ -1,0 +1,140 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+  keywords?: string;
+  ogImage?: string;
+  canonicalURL?: string;
+}
+
+const {
+  title,
+  description = "Terra Grade LLC - Professional grading, site preparation, and landscaping services in Hilliard, Florida. Over 30 years of experience in land development and construction.",
+  keywords = "grading, site preparation, landscaping, hardscape, retaining walls, pavers, outdoor kitchens, patios, Hilliard Florida, land development, construction",
+  ogImage = "/images/terra-grade-og.webp",
+  canonicalURL = new URL(Astro.url.pathname, Astro.site)
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="keywords" content={keywords} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href={canonicalURL} />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(ogImage, Astro.url)} />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={new URL(ogImage, Astro.url)} />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Schema.org markup for Google+ -->
+    <meta itemprop="name" content={title} />
+    <meta itemprop="description" content={description} />
+    <meta itemprop="image" content={new URL(ogImage, Astro.url)} />
+    
+    <!-- Additional SEO meta tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Terra Grade LLC" />
+    <meta name="geo.region" content="US-FL" />
+    <meta name="geo.placename" content="Hilliard, Florida" />
+    <meta name="geo.position" content="30.6893;-81.9256" />
+    <meta name="ICBM" content="30.6893, -81.9256" />
+    
+    <title>{title}</title>
+  </head>
+  <body class="antialiased">
+    <slot />
+    
+    <!-- Global styles -->
+    <style is:global>
+      @import '../styles/global.css';
+    </style>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Terra Grade LLC",
+        "description": "Professional grading, site preparation, and landscaping services",
+        "url": "https://terragrade.com",
+        "telephone": "+1-904-813-4719",
+        "email": "terragradellc@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4157 Charles Green Rd",
+          "addressLocality": "Hilliard",
+          "addressRegion": "FL",
+          "postalCode": "32046",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.6893,
+          "longitude": -81.9256
+        },
+        "openingHours": "Mo-Fr 07:00-18:00",
+        "priceRange": "$$",
+        "serviceArea": {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 30.6893,
+            "longitude": -81.9256
+          },
+          "geoRadius": "50000"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Terra Grade Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Site Grading",
+                "description": "Professional land grading and site preparation services"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardscape Installation",
+                "description": "Retaining walls, pavers, outdoor kitchens, and patios"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Site Preparation",
+                "description": "Complete site preparation for construction projects"
+              }
+            }
+          ]
+        }
+      }
+    </script>
+  </body>
+</html>

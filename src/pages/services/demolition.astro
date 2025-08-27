@@ -1,0 +1,339 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Demolition Services - Terra Grade LLC"
+  description="Professional demolition services in Hilliard, FL. Safe building demolition, structure removal, debris cleanup and site clearing for construction projects."
+  keywords="demolition, building demolition, structure removal, debris cleanup, site clearing, Hilliard Florida, commercial demolition, residential demolition"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-accent-50 to-secondary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/70"></div>
+      <div class="relative container-custom py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in-up">
+            <nav class="flex mb-6" aria-label="Breadcrumb">
+              <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                <li class="inline-flex items-center">
+                  <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-secondary-500">Services</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="flex items-center">
+                    <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-accent-500 font-medium">Demolition</span>
+                  </div>
+                </li>
+              </ol>
+            </nav>
+            
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-secondary-900 mb-6 leading-tight">
+              Professional <span class="bg-gradient-to-r from-accent-400 to-accent-500 bg-clip-text text-transparent">Demolition</span> Services
+            </h1>
+            <p class="text-xl text-secondary-600 mb-8 leading-relaxed">
+              Safe and efficient demolition services for residential and commercial structures. Complete building removal, debris cleanup, and site preparation.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <Button variant="accent" size="lg" href="/contact">
+                Request Quote
+              </Button>
+              <Button variant="secondary" size="lg" href="tel:+19048134719">
+                Call: (904) 813-4719
+              </Button>
+            </div>
+          </div>
+          <div class="animate-fade-in-up animation-delay-200">
+            <img 
+              src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247501/terra-grade/general/site-work-pic-2.jpg" 
+              alt="Professional demolition and structure removal services" 
+              class="rounded-2xl shadow-2xl w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Main Content -->
+          <div class="lg:col-span-2">
+            <h2 class="text-3xl font-display font-bold text-secondary-900 mb-6">
+              Complete Demolition Solutions
+            </h2>
+            <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+              When it's time to remove existing structures, Terra Grade LLC provides safe, efficient, and environmentally responsible demolition services. Our experienced team handles projects of all sizes with precision and care.
+            </p>
+            
+            <!-- Sub-services -->
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-4">
+                  Demolition Services Included:
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Building Demolition</h4>
+                      <p class="text-secondary-600 text-sm">Complete structural demolition of residential and commercial buildings.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Selective Demolition</h4>
+                      <p class="text-secondary-600 text-sm">Careful removal of specific structures while preserving surrounding areas.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Debris Removal</h4>
+                      <p class="text-secondary-600 text-sm">Complete cleanup and proper disposal of all demolition materials.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Foundation Removal</h4>
+                      <p class="text-secondary-600 text-sm">Safe removal of concrete foundations and underground structures.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Hazardous Material Handling</h4>
+                      <p class="text-secondary-600 text-sm">Safe identification and removal of asbestos and other hazardous materials.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-secondary-900 mb-2">Site Preparation</h4>
+                      <p class="text-secondary-600 text-sm">Complete site clearing and preparation for new construction.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Types of Projects -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Types of Demolition Projects
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Residential Demolition</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• Single-family homes</li>
+                      <li>• Mobile homes</li>
+                      <li>• Garages and outbuildings</li>
+                      <li>• Swimming pools</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="card">
+                    <h4 class="text-lg font-semibold text-secondary-900 mb-3">Commercial Demolition</h4>
+                    <ul class="space-y-2 text-secondary-600">
+                      <li>• Office buildings</li>
+                      <li>• Retail structures</li>
+                      <li>• Warehouses</li>
+                      <li>• Industrial facilities</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Process -->
+              <div>
+                <h3 class="text-2xl font-display font-semibold text-secondary-900 mb-6">
+                  Our Demolition Process
+                </h3>
+                <div class="space-y-6">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">1</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Site Assessment</h4>
+                      <p class="text-secondary-600">Comprehensive evaluation of the structure, utilities, and potential hazards before demolition begins.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">2</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Permit Acquisition</h4>
+                      <p class="text-secondary-600">Obtaining all necessary permits and ensuring compliance with local regulations and safety standards.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">3</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Utility Disconnection</h4>
+                      <p class="text-secondary-600">Safe disconnection of all utilities including electrical, gas, water, and telecommunications.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">4</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Safe Demolition</h4>
+                      <p class="text-secondary-600">Systematic demolition using appropriate equipment and techniques while maintaining safety protocols.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="flex items-start space-x-4">
+                    <div class="w-10 h-10 bg-accent-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <span class="text-white font-bold">5</span>
+                    </div>
+                    <div>
+                      <h4 class="text-lg font-semibold text-secondary-900 mb-2">Cleanup & Disposal</h4>
+                      <p class="text-secondary-600">Complete debris removal and proper disposal according to environmental regulations.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Sidebar -->
+          <div class="lg:col-span-1">
+            <!-- Contact Card -->
+            <div class="card mb-8">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Need Demolition Services?
+              </h3>
+              <p class="text-secondary-600 mb-6">
+                Contact us for a safe and efficient demolition solution for your project.
+              </p>
+              <div class="space-y-3">
+                <Button variant="accent" fullWidth href="/contact">
+                  Request Quote
+                </Button>
+                <Button variant="outline" fullWidth href="tel:+19048134719">
+                  Call Now
+                </Button>
+              </div>
+            </div>
+            
+            <!-- Equipment -->
+            <div class="card">
+              <h3 class="text-xl font-display font-semibold text-secondary-900 mb-4">
+                Our Equipment
+              </h3>
+              <ul class="space-y-3">
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Heavy-duty excavators</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Demolition hammers</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Debris removal trucks</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Safety equipment</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-accent-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-600">Specialized cutting tools</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-accent-400 to-accent-500">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Ready for Safe Demolition?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Get a comprehensive assessment and free quote for your demolition project. We ensure safe, efficient, and environmentally responsible demolition.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="secondary" size="lg" href="/contact">
+            Request Free Assessment
+          </Button>
+          <Button variant="outline" size="lg" href="/services" class="border-white text-white hover:bg-white hover:text-accent-500">
+            View Other Services
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

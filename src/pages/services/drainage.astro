@@ -1,0 +1,278 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Button from '../../components/Button.astro';
+---
+
+<BaseLayout 
+  title="Drainage Solutions - Terra Grade LLC"
+  description="Professional drainage solutions and stormwater management in Hilliard, FL. Drainage channels, retention systems and more."
+  keywords="drainage solutions, stormwater management, drainage channels, retention systems, Hilliard Florida"
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-secondary-50 to-primary-50 overflow-hidden">
+      <div class="absolute inset-0 bg-white/80"></div>
+      <div class="relative container-custom py-20">
+        <div class="text-center max-w-4xl mx-auto">
+          <nav class="flex justify-center mb-6" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+              <li class="inline-flex items-center">
+                <a href="/" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <a href="/services" class="text-secondary-600 hover:text-primary-500 transition-colors duration-200">Services</a>
+                </div>
+              </li>
+              <li>
+                <div class="flex items-center">
+                  <svg class="w-4 h-4 text-secondary-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  <span class="text-secondary-500 font-medium">Drainage Solutions</span>
+                </div>
+              </li>
+            </ol>
+          </nav>
+          
+          <h1 class="text-4xl md:text-6xl font-display font-bold text-secondary-900 mb-6 leading-tight animate-fade-in-up">
+            <span class="bg-gradient-to-r from-secondary-400 to-primary-400 bg-clip-text text-transparent">Drainage Solutions</span>
+          </h1>
+          <p class="text-xl text-secondary-600 mb-8 leading-relaxed animate-fade-in-up animation-delay-200">
+            Professional drainage systems and stormwater management to protect your property in Hilliard, FL and surrounding areas.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-300">
+            <Button variant="secondary" size="lg" href="/contact">
+              Request Free Quote
+            </Button>
+            <Button variant="primary" size="lg" href="tel:+19048134719">
+              Call: (904) 813-4719
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Details Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Professional Drainage Channels
+            </h2>
+            <p class="text-lg text-secondary-600 mb-6">
+              We design and install efficient drainage systems to manage water flow and prevent flooding.
+            </p>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Concrete Channels</h3>
+                  <p class="text-secondary-600">Construction of durable drainage channels with concrete lining.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Drainage Ditches</h3>
+                  <p class="text-secondary-600">Excavation and construction of ditches for surface water management.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Culvert Installation</h3>
+                  <p class="text-secondary-600">Installation of drainage pipes and culverts for water flow.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <img 
+              src="https://res.cloudinary.com/dxmhbzxkj/image/upload/v1735754535/terra-grade/grading/ditch-paving-pic-10.jpg" 
+              alt="Drainage channel construction" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <img 
+              src="https://res.cloudinary.com/dxmhbzxkj/image/upload/v1735754535/terra-grade/grading/ditch-paving-pic-17.jpg" 
+              alt="Stormwater management systems" 
+              class="rounded-2xl shadow-lg w-full h-auto"
+            />
+          </div>
+          <div class="order-1 lg:order-2">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
+              Stormwater Management
+            </h2>
+            <p class="text-lg text-secondary-600 mb-6">
+              We implement complete stormwater management systems to comply with regulations and protect the environment.
+            </p>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Retention Systems</h3>
+                  <p class="text-secondary-600">Construction of ponds and water retention systems.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Natural Filtration</h3>
+                  <p class="text-secondary-600">Filtration systems that improve water quality.</p>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-secondary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-secondary-900">Regulatory Compliance</h3>
+                  <p class="text-secondary-600">Designs that comply with all local and state regulations.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section-padding bg-secondary-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Benefits of Our Drainage Systems
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            Our professional drainage systems offer multiple benefits for your property.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Flood Protection</h3>
+            <p class="text-secondary-600">Prevents water damage and protects your real estate investment.</p>
+          </div>
+          
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Environmental Protection</h3>
+            <p class="text-secondary-600">Systems that protect local water resources.</p>
+          </div>
+          
+          <div class="card bg-white text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">Long-term Savings</h3>
+            <p class="text-secondary-600">Reduces maintenance costs and future repairs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-4">
+            Our Installation Process
+          </h2>
+          <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+            We follow a systematic process to ensure effective and durable drainage systems.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">1</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Site Assessment</h3>
+            <p class="text-secondary-600">We analyze water flow and specific terrain needs.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">2</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">System Design</h3>
+            <p class="text-secondary-600">We create a custom design that meets all regulations.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">3</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Excavation</h3>
+            <p class="text-secondary-600">We excavate channels and prepare the area according to specifications.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-400 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-white">4</span>
+            </div>
+            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Final Installation</h3>
+            <p class="text-secondary-600">We install the complete system and perform functionality tests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-secondary-400 to-primary-400">
+      <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+          Need Drainage Solutions?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Protect your property with our professional drainage systems. Contact our experts today.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="primary" size="lg" href="/contact">
+            Request Free Quote
+          </Button>
+          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-secondary-500">
+            Call: (904) 813-4719
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>
