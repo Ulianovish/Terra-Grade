@@ -3,6 +3,32 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Button from '../../components/Button.astro';
+import { getServices, getSiteSettings, getCompanyInfo } from '../../lib/sanity';
+import { urlFor } from '../../lib/sanity';
+
+// Fetch dynamic content from Sanity
+const services = await getServices();
+const siteSettings = await getSiteSettings();
+const companyInfo = await getCompanyInfo();
+
+// Group services by category
+const siteworkServices = services.filter(service => 
+  service.active && (
+    service.title.toLowerCase().includes('grading') ||
+    service.title.toLowerCase().includes('site') ||
+    service.title.toLowerCase().includes('excavation') ||
+    service.title.toLowerCase().includes('clearing')
+  )
+);
+
+const hardscapeServices = services.filter(service => 
+  service.active && (
+    service.title.toLowerCase().includes('hardscape') ||
+    service.title.toLowerCase().includes('patio') ||
+    service.title.toLowerCase().includes('retaining') ||
+    service.title.toLowerCase().includes('paver')
+  )
+);
 ---
 
 <BaseLayout 
@@ -38,14 +64,14 @@ import Button from '../../components/Button.astro';
             Professional <span class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent">Construction Services</span>
           </h1>
           <p class="text-xl text-secondary-600 mb-8 leading-relaxed animate-fade-in-up animation-delay-200">
-            Specialists in sitework, grading, and landscape hardscape services for residential and commercial projects in Hilliard, FL and surrounding areas. From initial site preparation to final finishing, we deliver quality results.
+            {companyInfo?.aboutUs || 'Specialists in sitework, grading, and landscape hardscape services for residential and commercial projects in Hilliard, FL and surrounding areas. From initial site preparation to final finishing, we deliver quality results.'}
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-300">
-            <Button variant="primary" size="lg" href="/contact">
-              Request Free Quote
+            <Button variant="primary" size="lg" href={siteSettings?.homeCTAPrimaryUrl || '/contact'}>
+              {siteSettings?.homeCTAPrimaryText || 'Request Free Quote'}
             </Button>
-            <Button variant="secondary" size="lg" href="tel:+19048134719">
-              Call: (904) 813-4719
+            <Button variant="secondary" size="lg" href={`tel:${companyInfo?.phone || '+19048134719'}`}>
+              Call: {companyInfo?.phone || '(904) 813-4719'}
             </Button>
           </div>
         </div>
@@ -206,7 +232,7 @@ import Button from '../../components/Button.astro';
                     class="w-full h-48 object-cover rounded-lg"
                 />
               </div>
-              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
                 Drainage Solutions
               </h4>
               <p class="text-secondary-600 mb-4">
@@ -214,25 +240,25 @@ import Button from '../../components/Button.astro';
               </p>
               <ul class="space-y-2 mb-6">
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Drainage channels
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Retention systems
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Stormwater management
                 </li>
               </ul>
-              <Button variant="secondary" fullWidth href="/services/drainage">
+              <Button variant="primary" fullWidth href="/services/drainage">
                 Learn More
               </Button>
             </div>
@@ -286,7 +312,7 @@ import Button from '../../components/Button.astro';
                     class="w-full h-48 object-cover rounded-lg"
                 />
               </div>
-              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
                 Demolition
               </h4>
               <p class="text-secondary-600 mb-4">
@@ -294,25 +320,25 @@ import Button from '../../components/Button.astro';
               </p>
               <ul class="space-y-2 mb-6">
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Controlled demolition
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Debris removal
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Site cleanup
                 </li>
               </ul>
-              <Button variant="secondary" fullWidth href="/services/demolition">
+              <Button variant="primary" fullWidth href="/services/demolition">
                 Learn More
               </Button>
             </div>
@@ -380,7 +406,7 @@ import Button from '../../components/Button.astro';
                     class="w-full h-48 object-cover rounded-lg"
                 />
               </div>
-              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
                 Retaining Wall Construction
               </h4>
               <p class="text-secondary-600 mb-4">
@@ -388,25 +414,25 @@ import Button from '../../components/Button.astro';
               </p>
               <ul class="space-y-2 mb-6">
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Block retaining walls
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Stone walls
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Erosion control
                 </li>
               </ul>
-              <Button variant="secondary" fullWidth href="/services/retaining-walls">
+              <Button variant="primary" fullWidth href="/services/retaining-walls">
                 Learn More
               </Button>
             </div>
@@ -500,7 +526,7 @@ import Button from '../../components/Button.astro';
                     class="w-full h-48 object-cover rounded-lg"
                 />
               </div>
-              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-secondary-500 transition-colors">
+              <h4 class="text-xl font-display font-semibold text-secondary-900 mb-3 group-hover:text-primary-500 transition-colors">
                 Outdoor Kitchens & BBQ Areas
               </h4>
               <p class="text-secondary-600 mb-4">
@@ -508,25 +534,25 @@ import Button from '../../components/Button.astro';
               </p>
               <ul class="space-y-2 mb-6">
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Outdoor kitchens
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   BBQ islands
                 </li>
                 <li class="flex items-center text-sm text-secondary-600">
-                  <svg class="w-4 h-4 text-secondary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-4 h-4 text-primary-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
                   </svg>
                   Entertainment areas
                 </li>
               </ul>
-              <Button variant="secondary" fullWidth href="/services/outdoor-kitchens">
+              <Button variant="primary" fullWidth href="/services/outdoor-kitchens">
                 Learn More
               </Button>
             </div>

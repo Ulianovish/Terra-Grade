@@ -1,0 +1,156 @@
+---
+import type { PortableTextBlock } from '@portabletext/types'
+
+interface Props {
+  value: PortableTextBlock[]
+  class?: string
+}
+
+const { value, class: className } = Astro.props
+
+// Simple portable text renderer for Astro
+function renderPortableText(blocks: PortableTextBlock[]): string {
+  if (!blocks || !Array.isArray(blocks)) {
+    return ''
+  }
+
+  return blocks
+    .map((block) => {
+      if (block._type === 'block') {
+        const style = block.style || 'normal'
+        const children = block.children || []
+        
+        const text = children
+          .map((child: any) => {
+            let text = child.text || ''
+            
+            // Apply marks (bold, italic, etc.)
+            if (child.marks && child.marks.length > 0) {
+              child.marks.forEach((mark: string) => {
+                switch (mark) {
+                  case 'strong':
+                    text = `<strong>${text}</strong>`
+                    break
+                  case 'em':
+                    text = `<em>${text}</em>`
+                    break
+                  case 'underline':
+                    text = `<u>${text}</u>`
+                    break
+                  case 'strike-through':
+                    text = `<s>${text}</s>`
+                    break
+                  case 'code':
+                    text = `<code>${text}</code>`
+                    break
+                }
+              })
+            }
+            
+            return text
+          })
+          .join('')
+
+        // Apply block styles
+        switch (style) {
+          case 'h1':
+            return `<h1>${text}</h1>`
+          case 'h2':
+            return `<h2>${text}</h2>`
+          case 'h3':
+            return `<h3>${text}</h3>`
+          case 'h4':
+            return `<h4>${text}</h4>`
+          case 'h5':
+            return `<h5>${text}</h5>`
+          case 'h6':
+            return `<h6>${text}</h6>`
+          case 'blockquote':
+            return `<blockquote>${text}</blockquote>`
+          case 'normal':
+          default:
+            return `<p>${text}</p>`
+        }
+      }
+      
+      // Handle other block types (images, etc.)
+      if (block._type === 'image') {
+        const alt = block.alt || ''
+        const asset = block.asset
+        if (asset && asset._ref) {
+          const projectId = import.meta.env.PUBLIC_SANITY_PROJECT_ID
+          const dataset = import.meta.env.PUBLIC_SANITY_DATASET
+          const imageId = asset._ref.replace('image-', '').replace('-jpg', '.jpg').replace('-png', '.png').replace('-webp', '.webp')
+          const imageUrl = `https://cdn.sanity.io/images/${projectId}/${dataset}/${imageId}`
+          return `<img src="${imageUrl}" alt="${alt}" class="w-full h-auto rounded-lg" />`
+        }
+      }
+      
+      return ''
+    })
+    .join('')
+}
+
+const renderedContent = renderPortableText(value)
+---
+
+<div class={className} set:html={renderedContent} />
+
+<style>
+  /* Portable text styles */
+  :global(.portable-text h1) {
+    @apply text-3xl font-bold mb-4 text-gray-900;
+  }
+  
+  :global(.portable-text h2) {
+    @apply text-2xl font-bold mb-3 text-gray-900;
+  }
+  
+  :global(.portable-text h3) {
+    @apply text-xl font-semibold mb-3 text-gray-900;
+  }
+  
+  :global(.portable-text h4) {
+    @apply text-lg font-semibold mb-2 text-gray-900;
+  }
+  
+  :global(.portable-text h5) {
+    @apply text-base font-semibold mb-2 text-gray-900;
+  }
+  
+  :global(.portable-text h6) {
+    @apply text-sm font-semibold mb-2 text-gray-900;
+  }
+  
+  :global(.portable-text p) {
+    @apply mb-4 text-gray-700 leading-relaxed;
+  }
+  
+  :global(.portable-text blockquote) {
+    @apply border-l-4 border-green-500 pl-4 italic text-gray-600 mb-4;
+  }
+  
+  :global(.portable-text strong) {
+    @apply font-semibold text-gray-900;
+  }
+  
+  :global(.portable-text em) {
+    @apply italic;
+  }
+  
+  :global(.portable-text u) {
+    @apply underline;
+  }
+  
+  :global(.portable-text s) {
+    @apply line-through;
+  }
+  
+  :global(.portable-text code) {
+    @apply bg-gray-100 px-1 py-0.5 rounded text-sm font-mono;
+  }
+  
+  :global(.portable-text img) {
+    @apply my-4 rounded-lg shadow-md;
+  }
+</style>

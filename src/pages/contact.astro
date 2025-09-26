@@ -3,6 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Button from '../components/Button.astro';
+import { getCompanyInfo, getSiteSettings } from '../lib/sanity';
+
+// Fetch dynamic content
+const companyInfo = await getCompanyInfo();
+const siteSettings = await getSiteSettings();
 ---
 
 <BaseLayout 
@@ -62,8 +67,8 @@ import Button from '../components/Button.astro';
             </div>
             <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Call Us</h3>
             <p class="text-secondary-600 mb-4">Available 24/7 for emergencies</p>
-            <a href="tel:+19048134719" class="text-accent-500 hover:text-accent-600 font-medium text-lg transition-colors duration-200">
-              (904) 813-4719
+            <a href={`tel:${companyInfo?.phone || '+19048134719'}`} class="text-accent-500 hover:text-accent-600 font-medium text-lg transition-colors duration-200">
+              {companyInfo?.phone || '(904) 813-4719'}
             </a>
           </div>
           
@@ -76,8 +81,8 @@ import Button from '../components/Button.astro';
             </div>
             <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Email Us</h3>
             <p class="text-secondary-600 mb-4">Response within 24 hours</p>
-            <a href="mailto:info@terragrade.com" class="text-accent-500 hover:text-accent-600 font-medium transition-colors duration-200">
-              info@terragrade.com
+            <a href={`mailto:${companyInfo?.email || 'info@terragrade.com'}`} class="text-accent-500 hover:text-accent-600 font-medium transition-colors duration-200">
+              {companyInfo?.email || 'info@terragrade.com'}
             </a>
           </div>
           
@@ -90,10 +95,10 @@ import Button from '../components/Button.astro';
               </svg>
             </div>
             <h3 class="text-xl font-display font-semibold text-secondary-900 mb-2">Visit Us</h3>
-            <p class="text-secondary-600 mb-4">Service throughout Northeast Florida</p>
+            <p class="text-secondary-600 mb-4">Service throughout {companyInfo?.primaryServiceArea || 'Northeast Florida'}</p>
             <address class="text-accent-500 not-italic">
-              Hilliard, FL 32046<br>
-              Nassau County
+              {companyInfo?.address || 'Hilliard, FL 32046'}<br>
+              {companyInfo?.primaryServiceArea || 'Nassau County'}
             </address>
           </div>
         </div>
@@ -297,15 +302,15 @@ import Button from '../components/Button.astro';
               <div class="space-y-3">
                 <div class="flex justify-between items-center">
                   <span class="text-secondary-600">Monday - Friday</span>
-                  <span class="font-medium text-secondary-900">7:00 AM - 6:00 PM</span>
+                  <span class="font-medium text-secondary-900">{companyInfo?.businessHours?.weekdays || '7:00 AM - 6:00 PM'}</span>
                 </div>
                 <div class="flex justify-between items-center">
                   <span class="text-secondary-600">Saturday</span>
-                  <span class="font-medium text-secondary-900">8:00 AM - 4:00 PM</span>
+                  <span class="font-medium text-secondary-900">{companyInfo?.businessHours?.saturday || '8:00 AM - 4:00 PM'}</span>
                 </div>
                 <div class="flex justify-between items-center">
                   <span class="text-secondary-600">Sunday</span>
-                  <span class="font-medium text-secondary-900">Emergencies Only</span>
+                  <span class="font-medium text-secondary-900">{companyInfo?.businessHours?.sunday || 'Emergencies Only'}</span>
                 </div>
                 <div class="pt-3 border-t border-secondary-200">
                   <div class="flex items-center text-accent-500">
@@ -324,42 +329,55 @@ import Button from '../components/Button.astro';
                   Service Areas
                 </h3>
               <div class="grid grid-cols-2 gap-3">
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Hilliard</span>
-                </div>
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Fernandina Beach</span>
-                </div>
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Yulee</span>
-                </div>
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Callahan</span>
-                </div>
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Nassau County</span>
-                </div>
-                <div class="flex items-center">
-                  <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
-                  </svg>
-                  <span class="text-secondary-700">Northeast FL</span>
-                </div>
+                {companyInfo?.serviceAreas && companyInfo.serviceAreas.length > 0 ? (
+                  companyInfo.serviceAreas.map((area: string) => (
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">{area}</span>
+                    </div>
+                  ))
+                ) : (
+                  <>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Hilliard</span>
+                    </div>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Fernandina Beach</span>
+                    </div>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Yulee</span>
+                    </div>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Callahan</span>
+                    </div>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Nassau County</span>
+                    </div>
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4 text-accent-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                      </svg>
+                      <span class="text-secondary-700">Northeast FL</span>
+                    </div>
+                  </>
+                )}
               </div>
             </div>
             

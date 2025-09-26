@@ -3,6 +3,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Button from '../components/Button.astro';
+import { getServices, getSiteSettings, getCompanyInfo } from '../lib/sanity';
+import { urlFor } from '../lib/sanity';
+
+// Fetch dynamic content from Sanity
+const services = await getServices();
+const siteSettings = await getSiteSettings();
+const companyInfo = await getCompanyInfo();
+
+// Get featured services (first 3 active services)
+const featuredServices = services.filter(service => service.active).slice(0, 3);
 ---
 
 <BaseLayout 
@@ -20,17 +30,17 @@ import Button from '../components/Button.astro';
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div class="animate-fade-in-up">
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-secondary-900 mb-6 leading-tight">
-              Transform Your <span class="text-gradient">Land</span> into Reality
+              {siteSettings?.homeHeroTitle || 'Professional Land Grading & Hardscape Services'}
             </h1>
             <p class="text-xl text-secondary-600 mb-8 leading-relaxed">
-              Specialists in land grading, site preparation, and hardscape services with over 30 years of experience in Hilliard, Florida.
+              {siteSettings?.homeHeroSubtitle || 'Transform your property with Terra Grade LLC\'s expert grading, site preparation, and hardscape services. Over 30 years of experience in Hilliard, Florida.'}
             </p>
             <div class="flex flex-col sm:flex-row gap-4">
-              <Button variant="primary" size="lg" href="/contact">
-                Free Quote
+              <Button variant="primary" size="lg" href={siteSettings?.homeCTAPrimaryUrl || '/contact'}>
+                {siteSettings?.homeCTAPrimaryText || 'Free Quote'}
               </Button>
-              <Button variant="secondary" size="lg" href="/services">
-                View Services
+              <Button variant="secondary" size="lg" href={siteSettings?.homeCTASecondaryUrl || '/services'}>
+                {siteSettings?.homeCTASecondaryText || 'View Services'}
               </Button>
             </div>
             <div class="mt-8 flex items-center space-x-6 text-sm text-secondary-600">
@@ -51,8 +61,8 @@ import Button from '../components/Button.astro';
           <div class="animate-fade-in-up animation-delay-200">
             <div class="relative">
               <img 
-                src="https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247536/terra-grade/grading/grade-work-pic-1.jpg" 
-                alt="Terra Grade LLC - Professional grading services" 
+                src={siteSettings?.homeHeroImage ? urlFor(siteSettings.homeHeroImage).width(800).height(600).url() : 'https://res.cloudinary.com/dwsdq4quw/image/upload/v1756247536/terra-grade/grading/grade-work-pic-1.jpg'} 
+                alt={siteSettings?.homeHeroImageAlt || 'Terra Grade LLC - Professional grading services'} 
                 class="rounded-2xl shadow-2xl w-full h-auto"
                 loading="eager"
               />
@@ -88,60 +98,44 @@ import Button from '../components/Button.astro';
         </div>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <!-- Grading Service -->
-          <div class="card hover:shadow-xl transition-shadow duration-300 group">
-            <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
-              Land Grading
-            </h3>
-            <p class="text-secondary-600 mb-6 leading-relaxed">
-              Professional land preparation with specialized machinery to create the perfect foundation for your project.
-            </p>
-            <Button variant="outline" size="sm" href="/services/grading" class="group-hover:border-primary-500 group-hover:text-primary-500">
-              Learn More
-            </Button>
-          </div>
-
-          <!-- Site Preparation Service -->
-          <div class="card hover:shadow-xl transition-shadow duration-300 group">
-            <div class="w-16 h-16 bg-gradient-to-br from-accent-400 to-accent-500 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
-              Site Preparation
-            </h3>
-            <p class="text-secondary-600 mb-6 leading-relaxed">
-              Complete land development including excavation, drainage, and construction preparation.
-            </p>
-            <Button variant="outline" size="sm" href="/services/site-preparation" class="group-hover:border-accent-400 group-hover:text-accent-400">
-              Learn More
-            </Button>
-          </div>
-
-          <!-- Hardscape Service -->
-          <div class="card hover:shadow-xl transition-shadow duration-300 group">
-            <div class="w-16 h-16 bg-gradient-to-br from-earth-400 to-earth-500 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"></path>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5a2 2 0 012-2h4a2 2 0 012 2v6H8V5z"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
-              Hardscape Services
-            </h3>
-            <p class="text-secondary-600 mb-6 leading-relaxed">
-              Installation of retaining walls, pavers, outdoor kitchens, and patios for functional and beautiful spaces.
-            </p>
-            <Button variant="outline" size="sm" href="/services/hardscape" class="group-hover:border-earth-400 group-hover:text-earth-400">
-              Learn More
-            </Button>
-          </div>
+          {featuredServices.map((service, index) => {
+            const gradientColors = [
+              'from-primary-500 to-primary-600',
+              'from-accent-400 to-accent-500', 
+              'from-earth-400 to-earth-500'
+            ];
+            const hoverColors = [
+              'group-hover:border-primary-500 group-hover:text-primary-500',
+              'group-hover:border-accent-400 group-hover:text-accent-400',
+              'group-hover:border-earth-400 group-hover:text-earth-400'
+            ];
+            return (
+              <div class="card hover:shadow-xl transition-shadow duration-300 group">
+                <div class={`w-16 h-16 bg-gradient-to-br ${gradientColors[index % 3]} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                  {service.featuredImage && (
+                    <img 
+                      src={urlFor(service.featuredImage).width(64).height(64).url()} 
+                      alt={service.title}
+                      class="w-8 h-8 text-white rounded"
+                    />
+                  ) || (
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                  )}
+                </div>
+                <h3 class="text-xl font-display font-semibold text-secondary-900 mb-3">
+                  {service.title}
+                </h3>
+                <p class="text-secondary-600 mb-6 leading-relaxed">
+                  {service.shortDescription}
+                </p>
+                <Button variant="outline" size="sm" href={`/services/${service.slug.current}`} class={hoverColors[index % 3]}>
+                  Learn More
+                </Button>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
@@ -152,10 +146,10 @@ import Button from '../components/Button.astro';
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary-900 mb-6">
-              Why Choose Terra Grade?
+              Why Choose {companyInfo?.companyName || 'Terra Grade'}?
             </h2>
             <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
-              With over 30 years of experience in land development and construction, Terra Grade LLC has established itself as a leader in grading and hardscape services in Hilliard, Florida.
+              {companyInfo?.aboutUs || 'With over 30 years of experience in land development and construction, Terra Grade LLC has established itself as a leader in grading and hardscape services in Hilliard, Florida.'}
             </p>
             
             <div class="space-y-6">
@@ -167,7 +161,7 @@ import Button from '../components/Button.astro';
                 </div>
                 <div>
                   <h3 class="text-lg font-semibold text-secondary-900 mb-2">Proven Experience</h3>
-                  <p class="text-secondary-600">Over three decades perfecting land development and construction techniques.</p>
+                  <p class="text-secondary-600">{companyInfo?.yearsOfExperience ? `Over ${companyInfo.yearsOfExperience} years` : 'Over three decades'} perfecting land development and construction techniques.</p>
                 </div>
               </div>
               
@@ -191,7 +185,7 @@ import Button from '../components/Button.astro';
                 </div>
                 <div>
                   <h3 class="text-lg font-semibold text-secondary-900 mb-2">Local Service</h3>
-                  <p class="text-secondary-600">Deep knowledge of the Hilliard area and local regulations.</p>
+                  <p class="text-secondary-600">Deep knowledge of {companyInfo?.serviceAreas?.[0] || 'the Hilliard area'} and local regulations.</p>
                 </div>
               </div>
             </div>
@@ -205,7 +199,7 @@ import Button from '../components/Button.astro';
             />
             <div class="absolute top-6 right-6 bg-white rounded-xl shadow-lg p-4">
               <div class="text-center">
-                <div class="text-2xl font-bold text-primary-500">30+</div>
+                <div class="text-2xl font-bold text-primary-500">{companyInfo?.yearsOfExperience ? `${companyInfo.yearsOfExperience}+` : '30+'}</div>
                 <div class="text-sm text-secondary-600">Years of Experience</div>
               </div>
             </div>
@@ -227,8 +221,8 @@ import Button from '../components/Button.astro';
           <Button variant="secondary" size="lg" href="/contact">
             Request Quote
           </Button>
-          <Button variant="outline" size="lg" href="tel:+19048134719" class="border-white text-white hover:bg-white hover:text-primary-500">
-            Call Now: (904) 813-4719
+          <Button variant="outline" size="lg" href={`tel:${companyInfo?.phone || '+19048134719'}`} class="border-white text-white hover:bg-white hover:text-primary-500">
+            Call Now: {companyInfo?.phone || '(904) 813-4719'}
           </Button>
         </div>
       </div>
